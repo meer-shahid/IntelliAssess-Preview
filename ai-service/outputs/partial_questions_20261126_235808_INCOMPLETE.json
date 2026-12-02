@@ -1,0 +1,485 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-11-27T00:20:28.839734",
+  "execution_status": "failed",
+  "input_document": "extracted_content_20261126_070306.json",
+  "source_document": "Class 10- Science.pdf",
+  "class": "Class 10",
+  "subject": "Science",
+  "difficulty": "medium",
+  "difficulty_distribution": null,
+  "llm_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "api_request_made": true,
+    "api_request_succeeded": true,
+    "fallback_invoked": false,
+    "fallback_reason": null,
+    "token_usage": {
+      "prompt_tokens": 15220,
+      "completion_tokens": 4902,
+      "total_tokens": 20122
+    },
+    "llm_calls": 27,
+    "request_duration_seconds": 1337.39,
+    "wall_clock_seconds": 1337.49,
+    "generation_strategy": "per-type batches, one grounded question per request, validated before acceptance",
+    "batch_count": 3,
+    "retries": 12
+  },
+  "curriculum_chapters": [
+    "Chapter 1: Chemical Reactions and Equations",
+    "Chapter 2: Acids, Bases and Salts",
+    "Chapter 3: Metals and Non-metals",
+    "Chapter 6: Life Processes",
+    "Chapter 7: Control and Coordination",
+    "Chapter 12: Electricity",
+    "Chapter 13: Magnetic Effects of Electric Current",
+    "Chapter 15: Our Environment"
+  ],
+  "total_requested": 10,
+  "total_generated": 9,
+  "total_marks": 16.0,
+  "exact_count_matched": false,
+  "quality_validation_passed": false,
+  "processing_time_seconds": 1340.4,
+  "section_breakdown": {
+    "mcq": {
+      "expected": 5,
+      "generated": 5,
+      "marks_per_question": 1.0
+    },
+    "short_answer": {
+      "expected": 3,
+      "generated": 3,
+      "marks_per_question": 2.0
+    },
+    "long_answer": {
+      "expected": 2,
+      "generated": 1,
+      "marks_per_question": 5.0
+    }
+  },
+  "duplicate_count": 0,
+  "status": "draft",
+  "questions": [
+    {
+      "question_ref": "MCQ_1",
+      "question_text": "In the respiration process, what is the chemical equation for the breakdown of glucose and oxygen to produce energy?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 1: Chemical Reactions and Equations",
+      "topic_name": "Combination Reaction",
+      "learning_objective": "Understand Combination Reaction",
+      "source_chapter": "Chapter 1: Chemical Reactions and Equations",
+      "source_topic": "Combination Reaction",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 17,
+      "source_passage": "We get this energy from the food we eat. During digestion, food is broken down into simpler substances. For example, rice, potatoes and bread contain carbohydrates. These carbohydrates are broken down to form glucose. This glucose combines with oxygen in the cells of our body and provides energy. The special name of this reaction is respiration, the process of which you will study in Chapter 6. C6H12O6(aq) + 6O2(aq) → 6CO2(aq) + 6H2O(l) + energy (1.18) (Glucose) (iii) The decomposition of vegetable matter into compost is also an example of an exothermic reaction. Identify the type of the reaction taking place in Activity 1.1, where heat is given out along with the formation of a single product. Chemical Reactions and Equations",
+      "explanation": "The correct equation shows the reaction of glucose and oxygen producing carbon dioxide, water, and energy. The number of molecules of each substance is balanced correctly.",
+      "options": [
+        {
+          "key": "A",
+          "text": "C6H12O6 + O2 → CO2 + H2O"
+        },
+        {
+          "key": "B",
+          "text": "C6H12O6 + 6O2 → 6CO2 + 6H2O + energy"
+        },
+        {
+          "key": "C",
+          "text": "C6H12O6 + O2 → 6CO2 + 6H2O"
+        },
+        {
+          "key": "D",
+          "text": "C6H12O6 + 6O2 → CO2 + H2O"
+        }
+      ],
+      "correct_answer": "B",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 1.0,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [
+          "C6H12O6 + 6O2 → 6CO2 + 6H2O"
+        ],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "B",
+          "answer_key": "B",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 4,
+        "seconds": 234.3,
+        "passage_reselected": true
+      }
+    },
+    {
+      "question_ref": "MCQ_2",
+      "question_text": "What is the effect of toothpastes with bases on tooth enamel?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 2: Acids, Bases and Salts",
+      "topic_name": "Importance of pH in Ever",
+      "learning_objective": "Understand Importance of pH in Ever",
+      "source_chapter": "Chapter 2: Acids, Bases and Salts",
+      "source_topic": "Importance of pH in Ever",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 37,
+      "source_passage": "Magnesium hydroxide (Milk of magnesia), a mild base, is often used for this purpose. pH change as the cause of tooth decay Tooth decay starts when the pH of the mouth is lower than 5.5. Tooth enamel, made up of calcium hydroxyapatite (a crystalline form of calcium phosphate) is the hardest substance in the body. It does not dissolve in water, but is corroded when the pH in the mouth is below 5.5. Bacteria present in the mouth produce acids by degradation of sugar and food particles remaining in the mouth after eating. The best way to prevent this is to clean the mouth after eating food. Using toothpastes, which are generally basic, for cleaning the teeth can neutralise the excess acid and prevent tooth decay.",
+      "explanation": "Toothpastes with bases neutralize excess acid, preventing tooth decay.",
+      "options": [
+        {
+          "key": "A",
+          "text": "It dissolves the tooth enamel"
+        },
+        {
+          "key": "B",
+          "text": "It speeds up tooth decay"
+        },
+        {
+          "key": "C",
+          "text": "It has no effect on tooth enamel"
+        },
+        {
+          "key": "D",
+          "text": "It neutralizes acid and protects tooth enamel"
+        }
+      ],
+      "correct_answer": "D",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.8,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "D",
+          "answer_key": "D",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 3,
+        "seconds": 138.7,
+        "passage_reselected": true
+      }
+    },
+    {
+      "question_ref": "MCQ_3",
+      "question_text": "What is the main method used to extract mercury from cinnabar ore?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 3: Metals and Non-metals",
+      "topic_name": "Enrichment of Ores",
+      "learning_objective": "Understand Enrichment of Ores",
+      "source_chapter": "Chapter 3: Metals and Non-metals",
+      "source_topic": "Enrichment of Ores",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 61,
+      "source_passage": "3.4.2 Enrichment of Ores mined from the earth are usually contaminated with large amounts of impurities such as soil, sand, etc., called gangue. The impurities must be removed from the ore prior to the extraction of the metal. The processes used for removing the gangue from the ore are based on the differences between the physical or chemical properties of the gangue and the ore. Different separation techniques are accordingly employed. 3.4.3 Extracting Metals Low in the Activity Series Metals low in the activity series are very unreactive. The oxides of these metals can be reduced to metals by heating alone. For example, cinnabar (HgS) is an ore of mercury. When it is heated in air, it is first converted into mercuric oxide (HgO).",
+      "explanation": "Cinnabar (HgS) is converted into mercuric oxide (HgO) when heated in air, extracting mercury from the ore.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Heating alone"
+        },
+        {
+          "key": "B",
+          "text": "Electrolysis"
+        },
+        {
+          "key": "C",
+          "text": "Crystallization"
+        },
+        {
+          "key": "D",
+          "text": "Distillation"
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 1.0,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "A",
+          "answer_key": "A",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 71.3,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "MCQ_4",
+      "question_text": "What is the role of chlorophyll in photosynthesis?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 6: Life Processes",
+      "topic_name": "Autotrophic Nutrition",
+      "learning_objective": "Understand Autotrophic Nutrition",
+      "source_chapter": "Chapter 6: Life Processes",
+      "source_topic": "Autotrophic Nutrition",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 72,
+      "source_passage": "For example, desert cuticle plants take up carbon dioxide at night and Upper prepare an intermediate which is acted upon epidermis by the energy absorbed by the chlorophyll during the day. Let us see how each of the components of the above reaction are necessary for photosynthesis. If you carefully observe a cross-section of a leaf under the microscope (shown in Fig. 6.1), you will notice that some cells contain green dots. These green dots are cell organelles called chloroplasts which contain chlorophyll. Let us do an activity which demonstrates that chlorophyll is essential for photosynthesis. 5 2. ae A Take a potted plant with variegated leaves — for example, money plant or crotons.",
+      "explanation": "Chlorophyll is essential for photosynthesis as it absorbs light energy.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Stores energy for the plant"
+        },
+        {
+          "key": "B",
+          "text": "Produces glucose from carbon dioxide"
+        },
+        {
+          "key": "C",
+          "text": "Absorbs light energy for photosynthesis"
+        },
+        {
+          "key": "D",
+          "text": "Absorbs carbon dioxide from the air"
+        }
+      ],
+      "correct_answer": "C",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.75,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "C",
+          "answer_key": "C",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 61.0,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "MCQ_5",
+      "question_text": "What is the primary difference between electrical impulses and chemical compounds in cell communication?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 7: Control and Coordination",
+      "topic_name": "Movement Due to Growth",
+      "learning_objective": "Understand Movement Due to Growth",
+      "source_chapter": "Chapter 7: Control and Coordination",
+      "source_topic": "Movement Due to Growth",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 98,
+      "source_passage": "If, instead of generating an electrical impulse, stimulated cells release a chemical compound, this compound would diffuse all around the original cell. If other cells around have the means to detect this compound using special molecules on their surfaces, then they would be able to recognise information, and even transmit it. This will be slower, of course, but it can potentially reach all cells of the body, regardless of nervous connections, and it can be done steadily and persistently. These compounds, or hormones used by multicellular organisms for control and coordination show a great deal of diversity, as we would expect. Different plant hormones help to coordinate growth, development and responses to the environment.",
+      "explanation": "Electrical impulses are faster and can only reach cells with nervous connections, while chemical compounds can spread more slowly but affect all cells in the body.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Electrical impulses are faster and can only reach cells with nervous connections."
+        },
+        {
+          "key": "B",
+          "text": "Chemical compounds can spread more slowly but affect all cells in the body."
+        },
+        {
+          "key": "C",
+          "text": "Electrical impulses are used for communication in single-celled organisms only."
+        },
+        {
+          "key": "D",
+          "text": "Chemical compounds are only used for communication in multicellular organisms."
+        }
+      ],
+      "correct_answer": "B",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.571,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "B",
+          "answer_key": "B",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 4,
+        "seconds": 181.0,
+        "passage_reselected": true
+      }
+    },
+    {
+      "question_ref": "SA_1",
+      "question_text": "What is Ohm’s law, and how does it relate to the V–I graph for a metallic wire? Explain with reference to Figure 12.3.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "unit_name": "Chapter 12: Electricity",
+      "topic_name": "Ohm’s Law",
+      "learning_objective": "Understand Ohm’s Law",
+      "source_chapter": "Chapter 12: Electricity",
+      "source_topic": "Ohm’s Law",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 108,
+      "source_passage": "The potential difference, V, across the ends of a given metallic wire in an electric circuit is directly proportional to the current flowing through it, provided its temperature remains the same. This is called Ohm’s law. In other words – Figure 12.3 V–I graph for a nichrome wire. A straight line plot shows that as the current through a wire increases, the potential difference across the wire increases linearly – this is Ohm’s law. V ∝ I (12.4) or V/I = constant or IR (12.5) In Eq. (12.4), R is a constant for the given metallic wire at a given temperature and is called its resistance. It is the property of a conductor to resist the flow of charges Science",
+      "explanation": "The concept of Ohm’s law is central to the answer, as it directly relates to the observed linear relationship in the V–I graph.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Ohm’s law states that the potential difference across the ends of a metallic wire is directly proportional to the current flowing through it, provided its temperature remains the same. Figure 12.3 shows a straight line plot, indicating that as the current through the wire increases, the potential difference across the wire also increases linearly. This relationship is consistent with Ohm’s law.",
+      "marking_points": [
+        "Understanding Ohm’s law",
+        "Interpreting the V–I graph",
+        "Linear relationship between current and potential difference"
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.864,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 50.8,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "SA_2",
+      "question_text": "What is the process called when a changing magnetic field in a conductor induces a current in another conductor? Explain the process.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "unit_name": "Chapter 13: Magnetic Effects of Electric Current",
+      "topic_name": "Electromagnetic Induction",
+      "learning_objective": "Understand Electromagnetic Induction",
+      "source_chapter": "Chapter 13: Magnetic Effects of Electric Current",
+      "source_topic": "Electromagnetic Induction",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 139,
+      "source_passage": "Coil-1 is called the primary coil and coil-2 is called the secondary coil. As the current in the first coil changes, the magnetic field associated with it also changes. Thus the magnetic field lines around the secondary coil also change. Hence the change in magnetic field lines associated with the secondary coil is the cause of induced electric current in it. This process, by which a changing magnetic field in a conductor induces a current in another conductor, is called electromagnetic induction. In practice we can induce current in a coil either by moving it in a magnetic field or by changing the magnetic field around it. It is convenient in most situations to move the coil in a magnetic field.",
+      "explanation": "The textbook explains the concept of electromagnetic induction in detail, linking the changing magnetic field in the primary coil to the induced current in the secondary coil.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "The process is called electromagnetic induction. It occurs when the current in the primary coil changes, causing the magnetic field around it to change. This change in magnetic field induces a current in the secondary coil. This is described in the passage as the changing magnetic field in the primary coil causing the magnetic field around the secondary coil to change, which in turn induces a current in the secondary coil.",
+      "marking_points": [
+        "Identification of electromagnetic induction as the process.",
+        "Explanation of the change in magnetic field in the primary coil and its effect on the secondary coil.",
+        "Use of the passage's own terms and concepts."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.8,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 48.4,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "SA_3",
+      "question_text": "What are the two main components of an ecosystem, and give an example of each? What does this example show about the interaction between biotic and abiotic components?",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "unit_name": "Chapter 15: Our Environment",
+      "topic_name": "Eco-system — Wha",
+      "learning_objective": "Understand Eco-system — Wha",
+      "source_chapter": "Chapter 15: Our Environment",
+      "source_topic": "Eco-system — Wha",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 146,
+      "source_passage": "All organisms such as plants, animals, microorganisms and human beings as well as the physical surroundings interact with each other and maintain a balance in nature. All the interacting organisms in an area together with the non-living constituents of the environment form an ecosystem. Thus, an ecosystem consists of biotic components comprising living organisms and abiotic components comprising physical factors like temperature, rainfall, wind, soil and minerals. For example, if you visit a garden you will find different plants, such as grasses, trees; flower bearing plants like rose, jasmine, sunflower; and animals like frogs, insects and birds.",
+      "explanation": "The answer relies on the concept of an ecosystem and its components as described in the textbook.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "An ecosystem consists of biotic components (living organisms) and abiotic components (non-living factors). For example, in a garden, there are plants like grasses and flowers, which are biotic, and physical factors like sunlight, water, and soil, which are abiotic. This example shows how living organisms (plants) interact with non-living factors (sunlight, water, soil) to form a balanced ecosystem.",
+      "marking_points": [
+        "Identification of biotic and abiotic components in an ecosystem.",
+        "Example of interaction between living and non-living components in a garden.",
+        "Understanding of how living and non-living components interact to form an ecosystem."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.889,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 50.6,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "LA_2",
+      "question_text": "How does the pH scale measure the acidity or basicity of a solution? What is the pH value of a neutral solution and what happens to the pH value as the concentration of hydronium ions increases or decreases? Explain with the help of the pH scale and the universal indicator.",
+      "question_type": "long_answer",
+      "difficulty": "medium",
+      "marks": 5.0,
+      "unit_name": "Chapter 2: Acids, Bases and Salts",
+      "topic_name": "What Do All Acids and All Bases Ha",
+      "learning_objective": "Understand What Do All Acids and All Bases Ha",
+      "source_chapter": "Chapter 2: Acids, Bases and Salts",
+      "source_topic": "What Do All Acids and All Bases Ha",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 35,
+      "source_passage": "We know how acid-base indicators can be used to distinguish between an acid and a base. We have also learnt in the previous section about dilution and decrease in concentration of H+ or OH– ions in solutions. Can we quantitatively find the amount of these ions present in a solution? Can we judge how strong a given acid or base is? We can do this by making use of a universal indicator, which is a mixture of several indicators. The universal indicator shows different colours at different concentrations of hydrogen ions in a solution. A scale for measuring hydrogen ion concentration in a solution, called pH scale has been developed. The p in pH stands for ‘potenz’ in German, meaning power. On the pH scale we can measure pH generally from 0 (very acidic) to 14 (very alkaline). pH should be thought of simply as a number which indicates the acidic or basic nature of a solution. Higher the hydronium ion concentration, lower is the pH value. The pH of a neutral solution is 7. Values less than 7 on the pH scale represent an acidic solution. As the pH value increases from 7 to 14, it represents an increase in OH– ion concentration in the solution, that is, increase in the strength of alkali (Fig. 2.6). Generally paper impregnated with the universal indicator is used for measuring pH. Figur Figure 2.6 e 2.6 Variation of pH with the change in concentration of H+(aq) and OH–(aq) ions Acids, Bases and Salts",
+      "explanation": "The pH scale and the universal indicator help in quantitatively determining the acidity or basicity of a solution.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "The pH scale measures the acidity or basicity of a solution by indicating the concentration of hydrogen ions (H⁺) in the solution. A neutral solution has a pH value of 7. As the concentration of H⁺ ions increases, the pH value decreases, indicating an increase in acidity. Conversely, as the concentration of H⁺ ions decreases, the pH value increases, indicating an increase in basicity. The universal indicator, which is a mixture of several indicators, shows different colours at different concentrations of H⁺ ions in a solution. This scale ranges from 0 (very acidic) to 14 (very alkaline). The pH of a neutral solution is 7. As the pH value increases from 7 to 14, it represents an increase in OH⁻ ion concentration in the solution, which is indicative of an increase in the strength of alkali. The universal indicator, often found in paper form, is used to measure pH values.",
+      "marking_points": [
+        "The pH scale measures acidity or basicity based on the concentration of H⁺ ions.",
+        "A neutral solution has a pH value of 7.",
+        "As H⁺ ion concentration increases, pH decreases, indicating increased acidity.",
+        "As H⁺ ion concentration decreases, pH increases, indicating increased basicity.",
+        "The universal indicator shows different colours at different H⁺ ion concentrations."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.778,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 100.1,
+        "passage_reselected": false
+      }
+    }
+  ]
+}

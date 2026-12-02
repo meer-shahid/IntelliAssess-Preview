@@ -1,0 +1,423 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-11-27T00:20:28.843970",
+  "input_document": "extracted_content_20261126_070306.json",
+  "source_document": "Class 10- Science.pdf",
+  "class": "Class 10",
+  "subject": "Science",
+  "difficulty": "medium",
+  "difficulty_distribution": null,
+  "requested_counts": {
+    "mcq": 5,
+    "short_answer": 3,
+    "long_answer": 2
+  },
+  "marks_distribution": {
+    "mcq": {
+      "marks_per_question": 1.0,
+      "total_marks": 5.0
+    },
+    "short_answer": {
+      "marks_per_question": 2.0,
+      "total_marks": 6.0
+    },
+    "long_answer": {
+      "marks_per_question": 5.0,
+      "total_marks": 10.0
+    }
+  },
+  "total_requested": 10,
+  "total_marks_requested": 21.0,
+  "stage_1": {
+    "pages_loaded": 156,
+    "passages_segmented": 450
+  },
+  "stage_2": {
+    "chapters": [
+      {
+        "chapter": "Chapter 1: Chemical Reactions and Equations",
+        "pdf_pages": [
+          11,
+          26
+        ],
+        "topics_identified": 12,
+        "topics_located": [
+          "Writing a Chemical Equation",
+          "Balanced Chemical Equations",
+          "Types of Chemical Rea",
+          "Combination Reaction",
+          "Decomposition Reaction",
+          "Displacement Reaction",
+          "Double Displacement Reaction",
+          "Oxidation and Reduction",
+          "Corrosion",
+          "Rancidity",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 2: Acids, Bases and Salts",
+        "pdf_pages": [
+          27,
+          46
+        ],
+        "topics_identified": 12,
+        "topics_located": [
+          "Acids and Bases",
+          "How do Metal Carbonates and Metal",
+          "Reaction of Metallic Oxides with Acids",
+          "Reaction of a Non-metallic Oxide with Base",
+          "What Do All Acids and All Bases Ha",
+          "Importance of pH in Ever",
+          "More About Salts",
+          "Family of Salts",
+          "pH of Salts",
+          "Chemicals from Common Salt",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 3: Metals and Non-metals",
+        "pdf_pages": [
+          47,
+          68
+        ],
+        "topics_identified": 17,
+        "topics_located": [
+          "Metals",
+          "Non-metals",
+          "Chemical Properties of Met",
+          "The Reactivity Series",
+          "How Do Metals and Non-met",
+          "Properties of Ionic Compounds",
+          "Occurrence of Met",
+          "Extraction of Metals",
+          "Enrichment of Ores",
+          "Extracting Metals",
+          "Refining of Metals",
+          "Prevention of Corrosion",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 6: Life Processes",
+        "pdf_pages": [
+          69,
+          89
+        ],
+        "topics_identified": 10,
+        "topics_located": [
+          "Autotrophic Nutrition",
+          "Heterotrophic Nutrition",
+          "Nutrition in Human Beings",
+          "Transportation in Human Beings",
+          "Transportation in Plants",
+          "Excretion in Human Beings",
+          "Excretion in Plants",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 7: Control and Coordination",
+        "pdf_pages": [
+          90,
+          102
+        ],
+        "topics_identified": 6,
+        "topics_located": [
+          "Animals – Nervous System",
+          "Human Brain",
+          "Coordination in Pl",
+          "Immediate Response to Stimulus",
+          "Movement Due to Growth",
+          "Hormones in Animals",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 12: Electricity",
+        "pdf_pages": [
+          103,
+          126
+        ],
+        "topics_identified": 13,
+        "topics_located": [
+          "Electric Current and Circuit",
+          "Electric Potential and Potential Difference",
+          "Circuit Diagram",
+          "Ohm’s Law",
+          "Factors on Which the Resist",
+          "Resistance of a System of Resistors",
+          "Resistors in series",
+          "Resistors in parallel",
+          "Heating Effect of Electric Current",
+          "Practical Applications of Heating Effect of",
+          "Electric Power",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 13: Magnetic Effects of Electric Current",
+        "pdf_pages": [
+          127,
+          145
+        ],
+        "topics_identified": 11,
+        "topics_located": [
+          "Magnetic Field and Field Lines",
+          "Right-Hand Thumb Rule Variable",
+          "Force on a Current",
+          "Electric Motor",
+          "Electromagnetic Induction",
+          "Electric Gener",
+          "Domestic Electric Circuits",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 15: Our Environment",
+        "pdf_pages": [
+          146,
+          154
+        ],
+        "topics_identified": 4,
+        "topics_located": [
+          "Eco-system — Wha",
+          "Food Chains and Webs",
+          "Ozone Layer and How",
+          "Managing the Garbage we Produce",
+          "Chapter Summary (What you have learnt)"
+        ]
+      }
+    ],
+    "topics_identified": 85,
+    "topics_located": 75,
+    "page_range_correction": {
+      "applied": true,
+      "verified_openers": 7,
+      "offset_applied": 1
+    }
+  },
+  "stage_3": {
+    "primary_passages": 24,
+    "reserve_passages": 64
+  },
+  "llm_provider": "ollama",
+  "llm_model": "qwen2.5:3b",
+  "llm_health_check": {
+    "reachable": true,
+    "model_installed": true,
+    "installed_models": [
+      "qwen2.5:3b"
+    ],
+    "latency_seconds": 0.469
+  },
+  "execution_status": "failed",
+  "llm_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "api_request_made": true,
+    "api_request_succeeded": true,
+    "fallback_invoked": false,
+    "fallback_reason": null,
+    "token_usage": {
+      "prompt_tokens": 15220,
+      "completion_tokens": 4902,
+      "total_tokens": 20122
+    },
+    "llm_calls": 27,
+    "request_duration_seconds": 1337.39,
+    "wall_clock_seconds": 1337.49,
+    "generation_strategy": "per-type batches, one grounded question per request, validated before acceptance",
+    "batch_count": 3,
+    "retries": 12
+  },
+  "generated_counts": {
+    "mcq": 5,
+    "short_answer": 3,
+    "long_answer": 1
+  },
+  "total_generated": 9,
+  "total_marks": 16.0,
+  "batch_reports": [
+    {
+      "batch": 1,
+      "question_type": "mcq",
+      "requested": 5,
+      "generated": 5,
+      "marks_per_question": 1.0,
+      "status": "success",
+      "duration_seconds": 686.33,
+      "llm_calls": 19,
+      "completion_tokens": 2239,
+      "rejected_attempts": [
+        {
+          "question_ref": "MCQ_1",
+          "attempt": 1,
+          "page": 14,
+          "chapter": "Chapter 1: Chemical Reactions and Equations",
+          "reason": "unbalanced chemical equation(s): ['Fe + 2H₂O → FeO₂ + H₂.']"
+        },
+        {
+          "question_ref": "MCQ_1",
+          "attempt": 2,
+          "page": 14,
+          "chapter": "Chapter 1: Chemical Reactions and Equations",
+          "reason": "question text is incomplete (cut off mid-sentence)"
+        },
+        {
+          "question_ref": "MCQ_1",
+          "attempt": 3,
+          "page": 15,
+          "chapter": "Chapter 1: Chemical Reactions and Equations",
+          "reason": "answer key B not confirmed: independent re-derivation chose D (ambiguous question or wrong key)"
+        },
+        {
+          "question_ref": "MCQ_2",
+          "attempt": 1,
+          "page": 27,
+          "chapter": "Chapter 2: Acids, Bases and Salts",
+          "reason": "question text is incomplete (cut off mid-sentence)"
+        },
+        {
+          "question_ref": "MCQ_2",
+          "attempt": 2,
+          "page": 27,
+          "chapter": "Chapter 2: Acids, Bases and Salts",
+          "reason": "answer choices were written inside the question stem"
+        },
+        {
+          "question_ref": "MCQ_5",
+          "attempt": 1,
+          "page": 93,
+          "chapter": "Chapter 7: Control and Coordination",
+          "reason": "question text is incomplete (cut off mid-sentence)"
+        },
+        {
+          "question_ref": "MCQ_5",
+          "attempt": 2,
+          "page": 93,
+          "chapter": "Chapter 7: Control and Coordination",
+          "reason": "correct option 'Frontal Lobe' is not supported by the source passage"
+        },
+        {
+          "question_ref": "MCQ_5",
+          "attempt": 3,
+          "page": 101,
+          "chapter": "Chapter 7: Control and Coordination",
+          "reason": "question text is incomplete (cut off mid-sentence)"
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "question_type": "short_answer",
+      "requested": 3,
+      "generated": 3,
+      "marks_per_question": 2.0,
+      "status": "success",
+      "duration_seconds": 149.85,
+      "llm_calls": 3,
+      "completion_tokens": 600,
+      "rejected_attempts": []
+    },
+    {
+      "batch": 3,
+      "question_type": "long_answer",
+      "requested": 2,
+      "generated": 1,
+      "marks_per_question": 5.0,
+      "status": "failed",
+      "duration_seconds": 501.3,
+      "llm_calls": 5,
+      "completion_tokens": 2063,
+      "rejected_attempts": [
+        {
+          "question_ref": "LA_1",
+          "attempt": 1,
+          "page": 22,
+          "chapter": "Chapter 1: Chemical Reactions and Equations",
+          "reason": "question text is incomplete (cut off mid-sentence)"
+        },
+        {
+          "question_ref": "LA_1",
+          "attempt": 2,
+          "page": 22,
+          "chapter": "Chapter 1: Chemical Reactions and Equations",
+          "reason": "question refers to 'the passage/text' instead of being a self-contained exam question"
+        },
+        {
+          "question_ref": "LA_1",
+          "attempt": 3,
+          "page": 21,
+          "chapter": "Chapter 1: Chemical Reactions and Equations",
+          "reason": "question text is incomplete (cut off mid-sentence)"
+        },
+        {
+          "question_ref": "LA_1",
+          "attempt": 4,
+          "page": 16,
+          "chapter": "Chapter 1: Chemical Reactions and Equations",
+          "reason": "question text is incomplete (cut off mid-sentence)"
+        }
+      ]
+    }
+  ],
+  "final_validation": {
+    "exact_counts": {
+      "passed": false,
+      "sections": [
+        {
+          "question_type": "mcq",
+          "expected": 5,
+          "generated": 5,
+          "marks_per_question": 1.0,
+          "wrong_marks": []
+        },
+        {
+          "question_type": "short_answer",
+          "expected": 3,
+          "generated": 3,
+          "marks_per_question": 2.0,
+          "wrong_marks": []
+        },
+        {
+          "question_type": "long_answer",
+          "expected": 2,
+          "generated": 1,
+          "marks_per_question": 5.0,
+          "wrong_marks": []
+        }
+      ]
+    },
+    "marks": {
+      "passed": false,
+      "expected_total_marks": 21.0,
+      "actual_total_marks": 16.0
+    },
+    "schema_and_quality": {
+      "passed": true,
+      "errors": []
+    },
+    "answers": {
+      "passed": true,
+      "issues": [],
+      "mcq_independently_verified": 5
+    },
+    "duplicates": {
+      "passed": true,
+      "pairs": []
+    },
+    "source_references": {
+      "passed": true,
+      "issues": []
+    },
+    "all_passed": false
+  },
+  "processing_time_seconds": 1340.4,
+  "output_file": "D:\\Major Project\\Anti Pro\\intelliassess\\ai-service\\outputs\\partial_questions_20261126_235808_INCOMPLETE.json",
+  "limitations": [
+    "Answers are produced by a local 3B-parameter LLM. They are grounded in and checked against the source passage (MCQ keys independently re-derived, model-answer term overlap, chemical-equation balance), but correctness is not guaranteed — teacher review is required before use.",
+    "Difficulty is controlled through the prompt (Bloom-level guidance); it is not measured."
+  ]
+}

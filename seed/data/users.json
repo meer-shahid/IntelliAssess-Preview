@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Admin User",
+    "email": "admin@intelliassess.com",
+    "password": "Admin@123456",
+    "role": "admin"
+  },
+  {
+    "name": "Dr. Sarah Johnson",
+    "email": "teacher1@intelliassess.com",
+    "password": "Teacher@123456",
+    "role": "teacher"
+  },
+  {
+    "name": "Mr. Rahul Sharma",
+    "email": "teacher2@intelliassess.com",
+    "password": "Teacher@123456",
+    "role": "teacher"
+  },
+  {
+    "name": "Ms. Priya Nair",
+    "email": "teacher3@intelliassess.com",
+    "password": "Teacher@123456",
+    "role": "teacher"
+  },
+  {
+    "name": "Arjun Mehta",
+    "email": "student1@intelliassess.com",
+    "password": "Student@123456",
+    "role": "student"
+  },
+  {
+    "name": "Ananya Singh",
+    "email": "student2@intelliassess.com",
+    "password": "Student@123456",
+    "role": "student"
+  },
+  {
+    "name": "Karan Patel",
+    "email": "student3@intelliassess.com",
+    "password": "Student@123456",
+    "role": "student"
+  },
+  {
+    "name": "Divya Reddy",
+    "email": "student4@intelliassess.com",
+    "password": "Student@123456",
+    "role": "student"
+  },
+  {
+    "name": "Amit Kumar",
+    "email": "student5@intelliassess.com",
+    "password": "Student@123456",
+    "role": "student"
+  },
+  {
+    "name": "Sneha Gupta",
+    "email": "student6@intelliassess.com",
+    "password": "Student@123456",
+    "role": "student"
+  },
+  {
+    "name": "Rohan Verma",
+    "email": "student7@intelliassess.com",
+    "password": "Student@123456",
+    "role": "student"
+  },
+  {
+    "name": "Pooja Iyer",
+    "email": "student8@intelliassess.com",
+    "password": "Student@123456",
+    "role": "student"
+  },
+  {
+    "name": "Vikram Rao",
+    "email": "student9@intelliassess.com",
+    "password": "Student@123456",
+    "role": "student"
+  },
+  {
+    "name": "Meera Krishnan",
+    "email": "student10@intelliassess.com",
+    "password": "Student@123456",
+    "role": "student"
+  }
+]

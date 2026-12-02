@@ -1,0 +1,290 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-11-28T11:08:30.039430",
+  "execution_status": "failed",
+  "input_document": "extracted_content.json",
+  "source_document": "class 5.pdf",
+  "class": "Class 5",
+  "subject": "Mathematics",
+  "difficulty": "medium",
+  "difficulty_distribution": null,
+  "llm_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "api_request_made": true,
+    "api_request_succeeded": true,
+    "fallback_invoked": false,
+    "fallback_reason": null,
+    "token_usage": {
+      "prompt_tokens": 10463,
+      "completion_tokens": 2271,
+      "total_tokens": 12734
+    },
+    "llm_calls": 16,
+    "request_duration_seconds": 673.68,
+    "wall_clock_seconds": 673.75,
+    "generation_strategy": "per-type batches, one grounded question per request, validated before acceptance",
+    "batch_count": 3,
+    "retries": 7
+  },
+  "curriculum_chapters": [
+    "Chapter 1: 5-digit numbers",
+    "Chapter 2: Addition",
+    "Chapter 3: Subtraction",
+    "Chapter 4: Factors and multiples",
+    "Chapter 5: Fractions",
+    "Chapter 6: Angles",
+    "Chapter 7: Circles",
+    "Chapter 8: Length",
+    "Chapter 9: Perimeter and Area",
+    "Chapter 10: Data Handling"
+  ],
+  "total_requested": 6,
+  "total_generated": 5,
+  "total_marks": 13.0,
+  "exact_count_matched": false,
+  "quality_validation_passed": false,
+  "processing_time_seconds": 675.17,
+  "section_breakdown": {
+    "mcq": {
+      "expected": 3,
+      "generated": 2,
+      "marks_per_question": 1.0
+    },
+    "short_answer": {
+      "expected": 2,
+      "generated": 2,
+      "marks_per_question": 3.0
+    },
+    "long_answer": {
+      "expected": 1,
+      "generated": 1,
+      "marks_per_question": 5.0
+    }
+  },
+  "duplicate_count": 0,
+  "status": "draft",
+  "questions": [
+    {
+      "question_ref": "MCQ_2",
+      "question_text": "What is the correct way to calculate the total cost of Mr. Mallappa's purchases?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 2: Addition",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Addition",
+      "source_chapter": "Chapter 2: Addition",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 29,
+      "source_passage": "Example 2 Find the sum of 23,567 and 34,131. Ten Th Th Addends + Sum = Example 3 Mr Mallappa purchased a scooter for himself and motor cycle for his son. The cost of the scooter is ` 34,221. The cost of the motor cycle is ` 35,678. Find the total amount paid by Mr. Mallappa to buy scooter and motor cycle. The cost of the scooter = ` 34,221. The cost of the motor cycle = ` 35,678. The amount paid by Mr. Mallappa Ten Th Th = cost of the + cost of the scooter motor cycle. + = ` 34,221 + ` 35,678 = = ` 69,899. ∴ Total amount paid by Mr. Mallappa is ` 69,899.",
+      "explanation": "The correct way to add the costs is to add ` 34,221 and ` 35,678, which equals ` 69,899.",
+      "options": [
+        {
+          "key": "A",
+          "text": "` 34,221 + ` 35,678 = ` 70,000"
+        },
+        {
+          "key": "B",
+          "text": "` 34,221 + ` 35,678 = ` 70,999"
+        },
+        {
+          "key": "C",
+          "text": "` 34,221 + ` 35,678 = ` 69,897"
+        },
+        {
+          "key": "D",
+          "text": "` 34,221 + ` 35,678 = ` 69,899"
+        }
+      ],
+      "correct_answer": "D",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.0,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "D",
+          "answer_key": "D",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 4,
+        "seconds": 233.7,
+        "passage_reselected": true
+      }
+    },
+    {
+      "question_ref": "MCQ_3",
+      "question_text": "What is the correct way to subtract 5-digit numbers?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 3: Subtraction",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Subtraction",
+      "source_chapter": "Chapter 3: Subtraction",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 36,
+      "source_passage": "2) The total number of students of standard five in all the schools of a taluk is 5,728. If the number of girls is 3,572, find the number of boys in the schools. 3) Sanjeev has ` 8,524. He donated ` 2,937 to an orphanage charitable trust. How much amount is left with him ? Subtraction of 5-digit numbers without borrowing. Subtraction of 5-digit numbers is the same as that of subtraction of 4-digit numbers. Recall that the digits are subtracted in this order – units, tens, hundreds, thousands and ten thousands. Example 1 Find the difference between 75,389 and 32,174 Let us represent subtraction of these two numbers through pictures as shown below. Ten Thousands Hundreds Tens Units Thousands =",
+      "explanation": "Subtraction of 5-digit numbers is done by subtracting units first, then tens, then hundreds, then thousands, and finally ten thousands. This matches the example given in the textbook.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Subtract units first, then tens, then hundreds, then thousands, and finally ten thousands."
+        },
+        {
+          "key": "B",
+          "text": "Borrow from the next digit if the top digit is smaller than the bottom digit."
+        },
+        {
+          "key": "C",
+          "text": "Add the two numbers together to find the difference"
+        },
+        {
+          "key": "D",
+          "text": "Subtract the smaller number from the larger number"
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.833,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "A",
+          "answer_key": "A",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 73.4,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "SA_1",
+      "question_text": "What is the total number of mobile phones left unsold in the factory after November and December if 42,534 mobiles were sold? Use the information from the factory's production numbers to solve the problem.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3.0,
+      "unit_name": "Chapter 4: Factors and multiples",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Factors and multiples",
+      "source_chapter": "Chapter 4: Factors and multiples",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 47,
+      "source_passage": "Exercise 3.2 I. Solve. 1) 54,398 + 24,897 - 39,486 2) 43,618 + 6,382 - 29,467 3) 21,679 + 27,428 - 2,438 II. Solve the following problems. 1) A mobile phone factory manufactures 23,715 mobiles in November and 34,160 mobiles in December. Out of them 42,534 mobiles were sold. Find how many mobiles are left unsold in the factory. 2) Mr. Anand has ` 15,282 in his bank account. He deposits ` 25,718 on Wednesday. He withdraws ` 30,145 on Thursday. Find his bank balance after withdrawal. 3) Mrs. Anita has ` 50,000 with her. She purchases a colour T.V. for `13,538 and a refrigerator for ` 16,990.",
+      "explanation": "The answer relies on the concept of addition and subtraction of whole numbers.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "The factory produced 23,715 mobiles in November and 34,160 in December. To find the total number of mobiles produced, I add the numbers: 23,715 + 34,160 = 57,875. If 42,534 mobiles were sold, the number left unsold is 57,875 - 42,534 = 15,341 mobiles.",
+      "marking_points": [
+        "Addition of production numbers",
+        "Subtraction of sold mobiles",
+        "Calculation of unsold mobiles"
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.75,
+        "calculations_verified": [
+          "23,715 + 34,160 = 57,875",
+          "57,875 - 42,534 = 15,341"
+        ],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 63.3,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "SA_2",
+      "question_text": "What is a fraction and how do you compare fractions with the same denominator? Explain with an example.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3.0,
+      "unit_name": "Chapter 5: Fractions",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Fractions",
+      "source_chapter": "Chapter 5: Fractions",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 58,
+      "source_passage": "Chapter - 5 FRACTIONS After studying this Chapter you can, n explain the meaning of fraction, n write fraction for the given situation, n give examples for fractions, n compare the fractions having, a) equal denominators b) equal numerators. n identify the greater or smaller fractions, n explain the meaning of equivalent fraction, n write equivalent fractions for a given fraction, n identify equivalent fractions, n locate , on the number line, n estimate the degree of closeness of a given fraction, n simplify the larger unit fractions into smaller unit fraction (dividing by common number).",
+      "explanation": "The answer demonstrates comprehension of fractions and the concept of comparing fractions with the same denominator.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "A fraction represents a part of a whole. To compare fractions with the same denominator, you look at the numerators. For example, in the fractions 3/5 and 2/5, 3/5 is greater because 3 is greater than 2. The concept relied on is understanding the meaning of fractions and comparing fractions with the same denominator.",
+      "marking_points": [
+        "Understanding fractions as parts of a whole.",
+        "Comparing fractions with the same denominator by looking at the numerators.",
+        "Identifying which fraction is greater based on the comparison."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.545,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 48.3,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "LA_1",
+      "question_text": "What are the key differences between a right angle and a straight angle? Explain using the information.",
+      "question_type": "long_answer",
+      "difficulty": "medium",
+      "marks": 5.0,
+      "unit_name": "Chapter 6: Angles",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Angles",
+      "source_chapter": "Chapter 6: Angles",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 86,
+      "source_passage": "Types of Angles Right angle Measure the following angles. The measure of all the angles are equal to 900. The angle having its measure as 900 is called right angle. In a right angle two sides of an angle are perpendicular to each other. In the figure PQR = 900. We say the side PQ is at right angle to side QR. Observe the way of denoting right angle (900). Activity 1 : Fold a circular paper through its centre. The measure of the angle is 1800. When you fold it through its centre once again, examine whether you get a right angle. Activity 2 : Take a set square from your geometry instrument box and trace its edges as shown in the figure. Examine whether it is a right angle. We can observe the formation of many right angles around us. For example, the angle formed between the adjacent edges of paper of a book, the angle formed between wall and floor, the angle formed between a wicket which is straight and the ground etc.",
+      "explanation": "The answer relies on the information provided in the textbook about the measures and properties of right and straight angles.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "A right angle measures 90 degrees, as stated in the passage. A straight angle measures 180 degrees, as mentioned in the passage. Therefore, a right angle is half the measure of a straight angle. The passage also explains that a right angle has its sides perpendicular to each other, while a straight angle is formed when a circular paper is folded through its center twice. The model answer covers the key points of the passage and compares the two angles effectively.",
+      "marking_points": [
+        "Right angle measures 90 degrees.",
+        "Straight angle measures 180 degrees.",
+        "Right angle sides are perpendicular to each other.",
+        "Straight angle is formed by folding the circular paper through its center twice.",
+        "Right angle and straight angle are different types of angles."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.429,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 63.1,
+        "passage_reselected": false
+      }
+    }
+  ]
+}

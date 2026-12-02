@@ -1,0 +1,50 @@
+{
+  "algorithm": "Algorithm 1 — OCR-Based Content Extraction",
+  "timestamp": "2026-12-02T00:03:53.550551",
+  "processing_time_seconds": 4.98,
+  "document": {
+    "name": "class 5.pdf",
+    "path": "D:\\Major Project\\Sources\\class 5.pdf",
+    "format": "PDF",
+    "mime_type": "application/pdf"
+  },
+  "pages": {
+    "total": 160,
+    "successfully_processed": 160,
+    "empty": 0,
+    "failed": 0,
+    "text_based": 160,
+    "scanned": 0,
+    "ocr_processed": 0
+  },
+  "ocr": {
+    "available": true,
+    "pytesseract_installed": true,
+    "binary_found": true,
+    "version": "5.5.3.20260724",
+    "binary_path": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+    "languages": [
+      "eng",
+      "osd"
+    ],
+    "used": false,
+    "pages_flagged_for_ocr": [],
+    "pages_actually_processed_ocr": [],
+    "pages_requiring_ocr": [],
+    "pages_ocr_failed": [],
+    "average_ocr_confidence": null,
+    "status_message": "Tesseract OCR 5.5.3.20260724 available at 'C:\\Program Files\\Tesseract-OCR\\tesseract.exe' (languages: eng, osd)."
+  },
+  "extraction": {
+    "methods_used": [
+      "pymupdf_text"
+    ],
+    "total_extracted_characters": 115814,
+    "completion_rate": 1.0,
+    "confidence_score": null,
+    "confidence_metric": "not_applicable_for_digital_text"
+  },
+  "warnings": [],
+  "errors": [],
+  "final_status": "success"
+}

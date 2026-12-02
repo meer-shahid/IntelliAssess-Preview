@@ -1,0 +1,361 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-11-27T10:37:42.693803",
+  "execution_status": "failed",
+  "input_document": "extracted_content_20261127_000904.json",
+  "source_document": "class 5.pdf",
+  "class": "Class 5",
+  "subject": "Mathematics",
+  "difficulty": "easy",
+  "difficulty_distribution": null,
+  "llm_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "api_request_made": true,
+    "api_request_succeeded": true,
+    "fallback_invoked": false,
+    "fallback_reason": null,
+    "token_usage": {
+      "prompt_tokens": 11974,
+      "completion_tokens": 2452,
+      "total_tokens": 14426
+    },
+    "llm_calls": 20,
+    "request_duration_seconds": 694.73,
+    "wall_clock_seconds": 694.87,
+    "generation_strategy": "per-type batches, one grounded question per request, validated before acceptance",
+    "batch_count": 3,
+    "retries": 8
+  },
+  "curriculum_chapters": [
+    "Chapter 1: 5-digit numbers",
+    "Chapter 2: Addition",
+    "Chapter 3: Subtraction",
+    "Chapter 4: Factors and multiples",
+    "Chapter 5: Fractions",
+    "Chapter 6: Angles",
+    "Chapter 7: Circles",
+    "Chapter 8: Length",
+    "Chapter 9: Perimeter and Area",
+    "Chapter 10: Data Handling"
+  ],
+  "total_requested": 7,
+  "total_generated": 6,
+  "total_marks": 9.0,
+  "exact_count_matched": false,
+  "quality_validation_passed": false,
+  "processing_time_seconds": 697.18,
+  "section_breakdown": {
+    "mcq": {
+      "expected": 5,
+      "generated": 4,
+      "marks_per_question": 1.0
+    },
+    "short_answer": {
+      "expected": 1,
+      "generated": 1,
+      "marks_per_question": 2.0
+    },
+    "long_answer": {
+      "expected": 1,
+      "generated": 1,
+      "marks_per_question": 3.0
+    }
+  },
+  "duplicate_count": 0,
+  "status": "draft",
+  "questions": [
+    {
+      "question_ref": "MCQ_1",
+      "question_text": "Which number has a 9 in the thousands place? 1) 99999 2) 54,917 3) 58,791 4) 52,169?",
+      "question_type": "mcq",
+      "difficulty": "easy",
+      "marks": 1.0,
+      "unit_name": "Chapter 1: 5-digit numbers",
+      "topic_name": "digit numbers",
+      "learning_objective": "Understand digit numbers",
+      "source_chapter": "Chapter 1: 5-digit numbers",
+      "source_topic": "digit numbers",
+      "source_document": "class 5.pdf",
+      "source_page_number": 23,
+      "source_passage": "Example 2 Arranging 5-digit numbers in descending order Write 57,093, 52,169, 54,917, 57,298, 58,791 in descending order. w First, compare the digits in ten thousands place. If the digits in ten thousands place are same, then compare the digits in thousands place. w Arrange the given numbers in descending order. 58,791; 57,298; 57,093; 54,917; 52,169 are in descending order. Exercise 1.1 I. Insert commas at appropriate places in the following numbers. Write in words. 1) 32894 2) 18415 3) 99999 4) 40003 II. Write the following numbers in figures using commas. 1) Forty five thousand six hundred eighteen. 2) Eighty two thousand three. 3) Thirteen thousand seven hundred nine. 4) Ninety four thousand three hundred fourteen. III.",
+      "explanation": "The question asks for a number with a 9 in the thousands place. Only 99999 fits this criterion.",
+      "options": [
+        {
+          "key": "A",
+          "text": "54,917"
+        },
+        {
+          "key": "B",
+          "text": "99999"
+        },
+        {
+          "key": "C",
+          "text": "58,791"
+        },
+        {
+          "key": "D",
+          "text": "52,169"
+        }
+      ],
+      "correct_answer": "B",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.0,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "B",
+          "answer_key": "B",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 3,
+        "seconds": 165.8,
+        "passage_reselected": true
+      }
+    },
+    {
+      "question_ref": "MCQ_2",
+      "question_text": "What is the total amount Sanmati deposited in the bank on Monday and Tuesday?",
+      "question_type": "mcq",
+      "difficulty": "easy",
+      "marks": 1.0,
+      "unit_name": "Chapter 2: Addition",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Addition",
+      "source_chapter": "Chapter 2: Addition",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 26,
+      "source_passage": "Unit - 2 ADDITION After studying this unit you can, n add the given 5-digit numbers without carrying, n add the given 5-digit numbers with carrying, n solve verbal problems based on addition of 5-digit numbers. Let us recall what we have learnt about addition of two or more 4 – digit numbers. Revision Exercise I. Add the following numbers. 1) 4,368 + 2,521 2) 2,673 + 5,134 3) 3,653 + 4,213 + 1,156 4) 1,345 + 2,463 + 564 II. Solve the following problems. 1. Sanmati deposited ` 3,672 on Monday and ` 4,678 on Tuesday in the bank. Find the total amount deposited by her. 2. The population of a village is 3,389. The population of another village is 4,893. Find the total population of both the villages. 3.",
+      "explanation": "Sanmati deposited ` 3,672 on Monday and ` 4,678 on Tuesday. The total amount deposited is 3,672 + 4,678 = 8,350.",
+      "options": [
+        {
+          "key": "A",
+          "text": "8,340"
+        },
+        {
+          "key": "B",
+          "text": "8,330"
+        },
+        {
+          "key": "C",
+          "text": "8,360"
+        },
+        {
+          "key": "D",
+          "text": "8,350"
+        }
+      ],
+      "correct_answer": "D",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.0,
+        "calculations_verified": [
+          "3,672 + 4,678 = 8,350"
+        ],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "D",
+          "answer_key": "D",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 3,
+        "seconds": 148.6,
+        "passage_reselected": true
+      }
+    },
+    {
+      "question_ref": "MCQ_3",
+      "question_text": "What is the total number of students in all the schools of the taluk?",
+      "question_type": "mcq",
+      "difficulty": "easy",
+      "marks": 1.0,
+      "unit_name": "Chapter 3: Subtraction",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Subtraction",
+      "source_chapter": "Chapter 3: Subtraction",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 36,
+      "source_passage": "2) The total number of students of standard five in all the schools of a taluk is 5,728. If the number of girls is 3,572, find the number of boys in the schools. 3) Sanjeev has ` 8,524. He donated ` 2,937 to an orphanage charitable trust. How much amount is left with him ? Subtraction of 5-digit numbers without borrowing. Subtraction of 5-digit numbers is the same as that of subtraction of 4-digit numbers. Recall that the digits are subtracted in this order – units, tens, hundreds, thousands and ten thousands. Example 1 Find the difference between 75,389 and 32,174 Let us represent subtraction of these two numbers through pictures as shown below. Ten Thousands Hundreds Tens Units Thousands =",
+      "explanation": "The total number of students is given as 5,728 in the textbook.",
+      "options": [
+        {
+          "key": "A",
+          "text": "5,728"
+        },
+        {
+          "key": "B",
+          "text": "2,156"
+        },
+        {
+          "key": "C",
+          "text": "3,572"
+        },
+        {
+          "key": "D",
+          "text": "8,524"
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.0,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "A",
+          "answer_key": "A",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 51.8,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "MCQ_5",
+      "question_text": "What is a fraction used to represent parts of a whole?",
+      "question_type": "mcq",
+      "difficulty": "easy",
+      "marks": 1.0,
+      "unit_name": "Chapter 5: Fractions",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Fractions",
+      "source_chapter": "Chapter 5: Fractions",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 58,
+      "source_passage": "Chapter - 5 FRACTIONS After studying this Chapter you can, n explain the meaning of fraction, n write fraction for the given situation, n give examples for fractions, n compare the fractions having, a) equal denominators b) equal numerators. n identify the greater or smaller fractions, n explain the meaning of equivalent fraction, n write equivalent fractions for a given fraction, n identify equivalent fractions, n locate , on the number line, n estimate the degree of closeness of a given fraction, n simplify the larger unit fractions into smaller unit fraction (dividing by common number).",
+      "explanation": "A fraction represents a part of a whole, not the total number of parts or the total parts themselves.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Number of parts"
+        },
+        {
+          "key": "B",
+          "text": "Number of parts compared to the whole"
+        },
+        {
+          "key": "C",
+          "text": "Total parts"
+        },
+        {
+          "key": "D",
+          "text": "Total number of parts"
+        }
+      ],
+      "correct_answer": "B",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.5,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "B",
+          "answer_key": "B",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 53.1,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "SA_1",
+      "question_text": "What are some situations where you can see angles formed in the environment? Explain two such situations.",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 2.0,
+      "unit_name": "Chapter 6: Angles",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Angles",
+      "source_chapter": "Chapter 6: Angles",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 79,
+      "source_passage": "Chapter - 6 ANGLES After studying this Chapter you can, n explain the meaning of an angle with the help of folded paper, sticks, hands of a clock etc., n identify the situations and objects where angles are formed in the surrounding environment, n measure and name the different angles, n identify right angle, acute angle and obtuse angle in the environment, n identify and use skillfully the instruments from a geometrical instrument box, n trace and draw right angle, acute angle and obtuse angle. Let us observe some of the daily activities. n When you stand in a line for marchfast, you will turn to your right or to your left, according to the instructions.",
+      "explanation": "The answer relies on the concept that angles can be observed in various situations and objects around us.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Angles are formed when you stand in a line for marchpast. You can also see angles when you fold paper to make a corner or when you watch the hands of a clock move.",
+      "marking_points": [
+        "Angles formed in a line for marchpast.",
+        "Angles formed when folding paper.",
+        "Angles formed by clock hands."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.545,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 38.5,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "LA_1",
+      "question_text": "Rita needs to construct a circle with a radius of 4 cm. If she places the needle of the compasses 4 cm away from the center, where should she place the tip of the pencil? Draw the line on the correct point and explain why. What is the total distance from the needle to the tip of the pencil in centimeters?",
+      "question_type": "long_answer",
+      "difficulty": "easy",
+      "marks": 3.0,
+      "unit_name": "Chapter 7: Circles",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Circles",
+      "source_chapter": "Chapter 7: Circles",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 103,
+      "source_passage": "Activity : Rita has to construct a circle of radius 4 cm. But her scale is broken. She has placed the needle of the compasses on the broken scale as shown in the figure. As she has to construct a circle of radius 4 cm, at which point she has to place the tip of the pencil ? Help her by drawing a line on that point. Exercise 7.2 1) Construct circles with the following radii a) 2 cm b) 2.5 cm c) 3.2 cm d) 3.5 cm e) 3.7 cm 2) The students in the following figures have to draw circles with the given radii. So the students have placed the compasses on the scale as shown. If they have placed the compasses correctly put 'ü' if not put ' û'. Take correct measurements and construct the circles in your book. a) b) 6 cm 4.5 cm c) d) 5 cm 3.3 cm",
+      "explanation": "The model answer relies on the definition of radius and diameter and the relationship between them.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Rita should place the tip of the pencil 4 cm away from the center. This is because the radius of the circle is 4 cm, and the radius is the distance from the center to any point on the circle. The total distance from the needle to the tip of the pencil is the diameter, which is twice the radius. Therefore, the total distance is 4 cm x 2 = 8 cm. The answer is 8 cm.",
+      "marking_points": [
+        "Understanding the definition of radius and diameter",
+        "Calculating the diameter from the radius",
+        "Using the compasses correctly to draw a circle",
+        "Recognizing the relationship between radius and diameter",
+        "Performing simple multiplication to find the diameter"
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.417,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 65.3,
+        "passage_reselected": false
+      }
+    }
+  ]
+}

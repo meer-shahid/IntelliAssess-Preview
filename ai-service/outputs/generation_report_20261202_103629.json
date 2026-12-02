@@ -1,0 +1,161 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-12-02T10:36:29.809133",
+  "input_document": "extracted_content_20261202_103502.json",
+  "source_document": "class 5.pdf",
+  "class": "Class 5",
+  "subject": "Mathematics",
+  "difficulty": "mixed",
+  "difficulty_distribution": {
+    "easy": 30,
+    "medium": 40,
+    "hard": 30
+  },
+  "requested_counts": {
+    "mcq": 2,
+    "short_answer": 1,
+    "long_answer": 1
+  },
+  "marks_distribution": {
+    "mcq": {
+      "marks_per_question": 1.0,
+      "total_marks": 2.0
+    },
+    "short_answer": {
+      "marks_per_question": 3.0,
+      "total_marks": 3.0
+    },
+    "long_answer": {
+      "marks_per_question": 5.0,
+      "total_marks": 5.0
+    }
+  },
+  "total_requested": 4,
+  "total_marks_requested": 10.0,
+  "stage_1": {
+    "pages_loaded": 160,
+    "passages_segmented": 177
+  },
+  "stage_2": {
+    "chapters": [
+      {
+        "chapter": "Chapter 1: 5-digit numbers",
+        "pdf_pages": [
+          10,
+          24
+        ],
+        "topics_identified": 7,
+        "topics_located": [
+          "digit numbers"
+        ]
+      },
+      {
+        "chapter": "Chapter 2: Addition",
+        "pdf_pages": [
+          25,
+          33
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 3: Subtraction",
+        "pdf_pages": [
+          34,
+          46
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 4: Factors and multiples",
+        "pdf_pages": [
+          47,
+          56
+        ],
+        "topics_identified": 6,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 5: Fractions",
+        "pdf_pages": [
+          57,
+          77
+        ],
+        "topics_identified": 2,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 6: Angles",
+        "pdf_pages": [
+          78,
+          94
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 7: Circles",
+        "pdf_pages": [
+          95,
+          103
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 8: Length",
+        "pdf_pages": [
+          104,
+          112
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 9: Perimeter and Area",
+        "pdf_pages": [
+          113,
+          134
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 10: Data Handling",
+        "pdf_pages": [
+          135,
+          152
+        ],
+        "topics_identified": 5,
+        "topics_located": []
+      }
+    ],
+    "topics_identified": 38,
+    "topics_located": 1,
+    "page_range_correction": {
+      "applied": false,
+      "verified_openers": 0
+    }
+  },
+  "stage_3": {
+    "primary_passages": 30,
+    "reserve_passages": 75
+  },
+  "llm_provider": "ollama",
+  "llm_model": "qwen2.5:3b",
+  "execution_status": "failed",
+  "error": "Ollama server not reachable at http://localhost:11434: All connection attempts failed. Start it with 'ollama serve' (an 'address already in use' error from that command means it is already running).",
+  "processing_time_seconds": 3.81,
+  "llm_error_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "api_request_made": false,
+    "api_request_succeeded": false,
+    "fallback_invoked": false,
+    "fallback_reason": "Server unreachable: All connection attempts failed",
+    "token_usage": null,
+    "request_duration_seconds": 0.0
+  },
+  "generated_counts": {}
+}

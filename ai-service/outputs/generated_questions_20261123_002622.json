@@ -1,0 +1,202 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-11-23T00:26:22.813439",
+  "input_document": "extracted_content_20261120_004840.json",
+  "class": "Class 5",
+  "subject": "Mathematics",
+  "difficulty": "mixed",
+  "difficulty_distribution": {
+    "easy": 34,
+    "medium": 33,
+    "hard": 33
+  },
+  "total_requested": 10,
+  "total_generated": 6,
+  "exact_count_matched": false,
+  "processing_time_seconds": 1.52,
+  "section_breakdown": {
+    "mcq": {
+      "expected": 5,
+      "generated": 4,
+      "marks_per_question": 1.0
+    },
+    "short_answer": {
+      "expected": 3,
+      "generated": 1,
+      "marks_per_question": 2.0
+    },
+    "long_answer": {
+      "expected": 2,
+      "generated": 1,
+      "marks_per_question": 5.0
+    }
+  },
+  "duplicate_count": 0,
+  "status": "draft",
+  "questions": [
+    {
+      "question_ref": "MCQ_1",
+      "question_text": "Which of the following statements is scientifically and conceptually accurate regarding General Curriculum in General Curriculum?",
+      "question_type": "mcq",
+      "unit_name": "General Curriculum",
+      "topic_name": "General Curriculum",
+      "learning_objective": "Demonstrate understanding of General Curriculum",
+      "difficulty": "easy",
+      "marks": 1.0,
+      "options": [
+        {
+          "key": "A",
+          "text": "It represents the fundamental principles and verified properties of General Curriculum."
+        },
+        {
+          "key": "B",
+          "text": "It only operates when external energy is completely absent in General Curriculum."
+        },
+        {
+          "key": "C",
+          "text": "It contradicts standard empirical observations established for General Curriculum."
+        },
+        {
+          "key": "D",
+          "text": "It is an obsolete concept with no practical application in General Curriculum."
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "explanation": "According to the curriculum, General Curriculum governs the core properties and functions under study in General Curriculum.",
+      "source_document": "class 5.pdf",
+      "source_page_number": 1
+    },
+    {
+      "question_ref": "MCQ_2",
+      "question_text": "What is the primary role or significance of General Curriculum as taught in General Curriculum?",
+      "question_type": "mcq",
+      "unit_name": "General Curriculum",
+      "topic_name": "General Curriculum",
+      "learning_objective": "Demonstrate understanding of General Curriculum",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "options": [
+        {
+          "key": "A",
+          "text": "To explain the essential mechanisms and characteristics governing General Curriculum."
+        },
+        {
+          "key": "B",
+          "text": "To serve purely as an unverified theoretical hypothesis without observable evidence."
+        },
+        {
+          "key": "C",
+          "text": "To eliminate the need for systematic measurement in General Curriculum."
+        },
+        {
+          "key": "D",
+          "text": "To negate the established relationships between General Curriculum and its components."
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "explanation": "The study of General Curriculum provides the foundational understanding for mechanisms in General Curriculum.",
+      "source_document": "class 5.pdf",
+      "source_page_number": 2
+    },
+    {
+      "question_ref": "MCQ_3",
+      "question_text": "In the context of General Curriculum, which feature distinguishes General Curriculum from related concepts?",
+      "question_type": "mcq",
+      "unit_name": "General Curriculum",
+      "topic_name": "General Curriculum",
+      "learning_objective": "Demonstrate understanding of General Curriculum",
+      "difficulty": "hard",
+      "marks": 1.0,
+      "options": [
+        {
+          "key": "A",
+          "text": "Its specific operational criteria and definitional attributes within General Curriculum."
+        },
+        {
+          "key": "B",
+          "text": "It operates independently of any natural or mathematical laws in General Curriculum."
+        },
+        {
+          "key": "C",
+          "text": "It has identical behavior to all opposing mechanisms in General Curriculum."
+        },
+        {
+          "key": "D",
+          "text": "It cannot be measured, classified, or demonstrated experimentally."
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "explanation": "General Curriculum is distinguished by its unique operational criteria and measurable attributes.",
+      "source_document": "class 5.pdf",
+      "source_page_number": 3
+    },
+    {
+      "question_ref": "MCQ_4",
+      "question_text": "When analyzing General Curriculum in General Curriculum, which observation is directly supported by the textbook?",
+      "question_type": "mcq",
+      "unit_name": "General Curriculum",
+      "topic_name": "General Curriculum",
+      "learning_objective": "Demonstrate understanding of General Curriculum",
+      "difficulty": "easy",
+      "marks": 1.0,
+      "options": [
+        {
+          "key": "A",
+          "text": "Consistent outcomes aligning with the standard principles of General Curriculum."
+        },
+        {
+          "key": "B",
+          "text": "Random and unpredictable fluctuations that invalidate General Curriculum."
+        },
+        {
+          "key": "C",
+          "text": "Complete independence from any principles discussed in General Curriculum."
+        },
+        {
+          "key": "D",
+          "text": "Direct contradiction of the foundational laws of General Curriculum."
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "explanation": "Textbook analysis confirms consistent outcomes that align with the core principles of General Curriculum.",
+      "source_document": "class 5.pdf",
+      "source_page_number": 4
+    },
+    {
+      "question_ref": "SA_1",
+      "question_text": "Explain the key concept of General Curriculum in General Curriculum. State two important points or characteristics.",
+      "question_type": "short_answer",
+      "unit_name": "General Curriculum",
+      "topic_name": "General Curriculum",
+      "learning_objective": "Explain key concepts and characteristics of General Curriculum",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Expected Answer Breakdown: 1. Accurate definition and conceptual explanation of General Curriculum (1.0 marks). 2. Identification of two specific characteristics, formulas, or practical textbook examples (1.0 marks).",
+      "explanation": null,
+      "source_document": "class 5.pdf",
+      "source_page_number": 1
+    },
+    {
+      "question_ref": "LA_1",
+      "question_text": "Provide a detailed examination of General Curriculum in General Curriculum: (a) Define and explain the underlying principle. (b) Describe its practical significance or step-by-step application with an illustrative example.",
+      "question_type": "long_answer",
+      "unit_name": "General Curriculum",
+      "topic_name": "General Curriculum",
+      "learning_objective": "Provide comprehensive structured explanation of General Curriculum",
+      "difficulty": "hard",
+      "marks": 5.0,
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Comprehensive Marking Rubric: Part (a) Clear and precise definition of General Curriculum with foundational principles (2.0 marks). Part (b) Detailed, step-by-step description of practical significance or procedure with accurate diagram/example (3.0 marks).",
+      "explanation": null,
+      "source_document": "class 5.pdf",
+      "source_page_number": 1
+    }
+  ]
+}

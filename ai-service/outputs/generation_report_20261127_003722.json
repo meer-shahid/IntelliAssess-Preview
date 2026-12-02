@@ -1,0 +1,429 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-11-27T00:48:13.528070",
+  "input_document": "extracted_content_20261126_070306.json",
+  "source_document": "Class 10- Science.pdf",
+  "class": "Class 10",
+  "subject": "Science",
+  "difficulty": "medium",
+  "difficulty_distribution": null,
+  "requested_counts": {
+    "mcq": 5,
+    "short_answer": 3,
+    "long_answer": 2
+  },
+  "marks_distribution": {
+    "mcq": {
+      "marks_per_question": 1.0,
+      "total_marks": 5.0
+    },
+    "short_answer": {
+      "marks_per_question": 2.0,
+      "total_marks": 6.0
+    },
+    "long_answer": {
+      "marks_per_question": 5.0,
+      "total_marks": 10.0
+    }
+  },
+  "total_requested": 10,
+  "total_marks_requested": 21.0,
+  "stage_1": {
+    "pages_loaded": 156,
+    "passages_segmented": 450
+  },
+  "stage_2": {
+    "chapters": [
+      {
+        "chapter": "Chapter 1: Chemical Reactions and Equations",
+        "pdf_pages": [
+          11,
+          26
+        ],
+        "topics_identified": 12,
+        "topics_located": [
+          "Writing a Chemical Equation",
+          "Balanced Chemical Equations",
+          "Types of Chemical Rea",
+          "Combination Reaction",
+          "Decomposition Reaction",
+          "Displacement Reaction",
+          "Double Displacement Reaction",
+          "Oxidation and Reduction",
+          "Corrosion",
+          "Rancidity",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 2: Acids, Bases and Salts",
+        "pdf_pages": [
+          27,
+          46
+        ],
+        "topics_identified": 12,
+        "topics_located": [
+          "Acids and Bases",
+          "How do Metal Carbonates and Metal",
+          "Reaction of Metallic Oxides with Acids",
+          "Reaction of a Non-metallic Oxide with Base",
+          "What Do All Acids and All Bases Ha",
+          "Importance of pH in Ever",
+          "More About Salts",
+          "Family of Salts",
+          "pH of Salts",
+          "Chemicals from Common Salt",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 3: Metals and Non-metals",
+        "pdf_pages": [
+          47,
+          68
+        ],
+        "topics_identified": 17,
+        "topics_located": [
+          "Metals",
+          "Non-metals",
+          "Chemical Properties of Met",
+          "The Reactivity Series",
+          "How Do Metals and Non-met",
+          "Properties of Ionic Compounds",
+          "Occurrence of Met",
+          "Extraction of Metals",
+          "Enrichment of Ores",
+          "Extracting Metals",
+          "Refining of Metals",
+          "Prevention of Corrosion",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 6: Life Processes",
+        "pdf_pages": [
+          69,
+          89
+        ],
+        "topics_identified": 10,
+        "topics_located": [
+          "Autotrophic Nutrition",
+          "Heterotrophic Nutrition",
+          "Nutrition in Human Beings",
+          "Transportation in Human Beings",
+          "Transportation in Plants",
+          "Excretion in Human Beings",
+          "Excretion in Plants",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 7: Control and Coordination",
+        "pdf_pages": [
+          90,
+          102
+        ],
+        "topics_identified": 6,
+        "topics_located": [
+          "Animals – Nervous System",
+          "Human Brain",
+          "Coordination in Pl",
+          "Immediate Response to Stimulus",
+          "Movement Due to Growth",
+          "Hormones in Animals",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 12: Electricity",
+        "pdf_pages": [
+          103,
+          126
+        ],
+        "topics_identified": 13,
+        "topics_located": [
+          "Electric Current and Circuit",
+          "Electric Potential and Potential Difference",
+          "Circuit Diagram",
+          "Ohm’s Law",
+          "Factors on Which the Resist",
+          "Resistance of a System of Resistors",
+          "Resistors in series",
+          "Resistors in parallel",
+          "Heating Effect of Electric Current",
+          "Practical Applications of Heating Effect of",
+          "Electric Power",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 13: Magnetic Effects of Electric Current",
+        "pdf_pages": [
+          127,
+          145
+        ],
+        "topics_identified": 11,
+        "topics_located": [
+          "Magnetic Field and Field Lines",
+          "Right-Hand Thumb Rule Variable",
+          "Force on a Current",
+          "Electric Motor",
+          "Electromagnetic Induction",
+          "Electric Gener",
+          "Domestic Electric Circuits",
+          "Chapter Summary (What you have learnt)"
+        ]
+      },
+      {
+        "chapter": "Chapter 15: Our Environment",
+        "pdf_pages": [
+          146,
+          154
+        ],
+        "topics_identified": 4,
+        "topics_located": [
+          "Eco-system — Wha",
+          "Food Chains and Webs",
+          "Ozone Layer and How",
+          "Managing the Garbage we Produce",
+          "Chapter Summary (What you have learnt)"
+        ]
+      }
+    ],
+    "topics_identified": 85,
+    "topics_located": 75,
+    "page_range_correction": {
+      "applied": true,
+      "verified_openers": 7,
+      "offset_applied": 1
+    }
+  },
+  "stage_3": {
+    "primary_passages": 24,
+    "reserve_passages": 64
+  },
+  "llm_provider": "ollama",
+  "llm_model": "qwen2.5:3b",
+  "llm_health_check": {
+    "reachable": true,
+    "model_installed": true,
+    "installed_models": [
+      "qwen2.5:3b"
+    ],
+    "latency_seconds": 0.386
+  },
+  "execution_status": "failed",
+  "llm_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "api_request_made": true,
+    "api_request_succeeded": true,
+    "fallback_invoked": false,
+    "fallback_reason": null,
+    "token_usage": {
+      "prompt_tokens": 14130,
+      "completion_tokens": 3687,
+      "total_tokens": 17817
+    },
+    "llm_calls": 25,
+    "request_duration_seconds": 648.96,
+    "wall_clock_seconds": 649.05,
+    "generation_strategy": "per-type batches, one grounded question per request, validated before acceptance",
+    "batch_count": 3,
+    "retries": 10
+  },
+  "generated_counts": {
+    "mcq": 4,
+    "short_answer": 3,
+    "long_answer": 2
+  },
+  "total_generated": 9,
+  "total_marks": 20.0,
+  "batch_reports": [
+    {
+      "batch": 1,
+      "question_type": "mcq",
+      "requested": 5,
+      "generated": 4,
+      "marks_per_question": 1.0,
+      "status": "failed",
+      "duration_seconds": 405.88,
+      "llm_calls": 19,
+      "completion_tokens": 2164,
+      "rejected_attempts": [
+        {
+          "question_ref": "MCQ_1",
+          "attempt": 1,
+          "page": 14,
+          "chapter": "Chapter 1: Chemical Reactions and Equations",
+          "reason": "unbalanced chemical equation(s): ['Fe + 4H2O → Fe3O4 + H2.', 'Fe + 4 H2O → Fe3O4 + H2.']",
+          "rejected_question": "What is the correct balanced chemical equation for the reaction between Fe and H2O to form Fe3O4 and H2?",
+          "rejected_answer": "The textbook mentions that the partly balanced equation is Fe + 4 H2O → Fe3O4 + H2. This is the only balanced equation provided in the textbook."
+        },
+        {
+          "question_ref": "MCQ_1",
+          "attempt": 2,
+          "page": 14,
+          "chapter": "Chapter 1: Chemical Reactions and Equations",
+          "reason": "answer choices were written inside the question stem",
+          "rejected_question": "Which element needs to be balanced first in the reaction to balance hydrogen atoms? A) Fe B) H C) O D) C.",
+          "rejected_answer": "The reaction needs to balance hydrogen atoms first because H2O is already balanced with 4 H atoms on the left, and hydrogen atoms are unbalanced on the right side of the equation."
+        },
+        {
+          "question_ref": "MCQ_2",
+          "attempt": 1,
+          "page": 27,
+          "chapter": "Chapter 2: Acids, Bases and Salts",
+          "reason": "answer key D not confirmed: independent re-derivation chose C (ambiguous question or wrong key)",
+          "rejected_question": "Which indicator changes color when it comes into contact with a base?",
+          "rejected_answer": "Turmeric changes color when it comes into contact with a base, as mentioned in the textbook."
+        },
+        {
+          "question_ref": "MCQ_2",
+          "attempt": 2,
+          "page": 27,
+          "chapter": "Chapter 2: Acids, Bases and Salts",
+          "reason": "answer choices were written inside the question stem",
+          "rejected_question": "Which indicator can be used to test for both acids and bases effectively? A) Turmeric B) Litmus C) Methyl Orange D) Phenolphthalein.",
+          "rejected_answer": "Methyl Orange can be used to test for both acids and bases, changing color in both acidic and basic solutions."
+        },
+        {
+          "question_ref": "MCQ_2",
+          "attempt": 3,
+          "page": 37,
+          "chapter": "Chapter 2: Acids, Bases and Salts",
+          "reason": "answer choices were written inside the question stem",
+          "rejected_question": "What happens when the pH in the mouth is below 5.5? Milk of magnesia, a base, can prevent tooth decay by neutralizing what? A) Acids from sugar breakdown B) Salts from calcium hydroxyapatite C) Bases from tooth enamel D) Oxides from tooth decay.",
+          "rejected_answer": "When the pH in the mouth is below 5.5, tooth enamel, which is made up of calcium hydroxyapatite, is corroded by acids produced by bacteria in the mouth."
+        },
+        {
+          "question_ref": "MCQ_2",
+          "attempt": 4,
+          "page": 33,
+          "chapter": "Chapter 2: Acids, Bases and Salts",
+          "reason": "answer key D not confirmed: independent re-derivation chose C (ambiguous question or wrong key)",
+          "rejected_question": "What happens when a base is dissolved in water?",
+          "rejected_answer": "The textbook states that acids give H3O+ or H+(aq) ion in water, and it also mentions that bases give OH− ions in water. The correct option is C."
+        },
+        {
+          "question_ref": "MCQ_4",
+          "attempt": 1,
+          "page": 72,
+          "chapter": "Chapter 6: Life Processes",
+          "reason": "answer choices were written inside the question stem",
+          "rejected_question": "Why do desert cuticle plants prepare an intermediate during the night? A) To store carbon dioxide for daytime use B) To prevent water loss C) To prepare for the next day's photosynthesis D) To increase their night-time temperature.",
+          "rejected_answer": "Desert cuticle plants prepare an intermediate during the night to store carbon dioxide for daytime use, as mentioned in the textbook."
+        },
+        {
+          "question_ref": "MCQ_5",
+          "attempt": 1,
+          "page": 93,
+          "chapter": "Chapter 7: Control and Coordination",
+          "reason": "answer choices were written inside the question stem",
+          "rejected_question": "What part of the brain is primarily responsible for coordinating voluntary actions? A) Cerebellum B) Brainstem C) Frontal lobe D) Parietal lobe.",
+          "rejected_answer": "The frontal lobe is crucial for planning and executing voluntary actions, making option C the correct answer according to the textbook."
+        },
+        {
+          "question_ref": "MCQ_5",
+          "attempt": 2,
+          "page": 93,
+          "chapter": "Chapter 7: Control and Coordination",
+          "reason": "answer choices were written inside the question stem",
+          "rejected_question": "Which part of the brain primarily controls voluntary actions such as writing and talking? A) Cerebellum B) Medulla oblongata C) Frontal lobe D) Brainstem.",
+          "rejected_answer": "The frontal lobe is responsible for voluntary actions, such as writing and talking, which are based on decision-making."
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "question_type": "short_answer",
+      "requested": 3,
+      "generated": 3,
+      "marks_per_question": 2.0,
+      "status": "success",
+      "duration_seconds": 73.31,
+      "llm_calls": 3,
+      "completion_tokens": 487,
+      "rejected_attempts": []
+    },
+    {
+      "batch": 3,
+      "question_type": "long_answer",
+      "requested": 2,
+      "generated": 2,
+      "marks_per_question": 5.0,
+      "status": "success",
+      "duration_seconds": 169.86,
+      "llm_calls": 3,
+      "completion_tokens": 1036,
+      "rejected_attempts": [
+        {
+          "question_ref": "LA_2",
+          "attempt": 1,
+          "page": 35,
+          "chapter": "Chapter 2: Acids, Bases and Salts",
+          "reason": "question refers to 'the passage/text' instead of being a self-contained exam question",
+          "rejected_question": "How does the pH scale indicate the strength of an acid or base? Explain the pH scale from 0 to 14, and how the concentration of hydrogen ions (H+) and hydroxide ions (OH-) affects the pH value. What is the pH of a neutral solution and how does pH change as the concentration of H+ ions increases or decreases? Use the information from the passage to answer.",
+          "rejected_answer": "The pH scale indicates the strength of an acid or base by measuring the concentration of hydrogen ions (H+). On this scale, a pH of 7 indicates a neutral solution. Solutions with a pH less than 7 are acidic, and solutions with a pH greater than 7 are basic or alkaline. The pH scale ranges from 0 to 14. A pH of 0 represents a very acidic solution, while a pH of 14 represents a very basic solution. The pH value is inversely related to the concentration of hydrogen ions (H+). As the concentration of H+ ions increases, the pH value decreases, making the solution more acidic. Conversely, as the concentration of H+ ions decreases, the pH value increases, making the solution more basic. A neutral solution has a pH of 7. Therefore, as the concentration of H+ ions increases, the pH value decreases. This concept is supported by the passage, which explains the pH scale and its relationship to hydrogen ion concentration."
+        }
+      ]
+    }
+  ],
+  "final_validation": {
+    "exact_counts": {
+      "passed": false,
+      "sections": [
+        {
+          "question_type": "mcq",
+          "expected": 5,
+          "generated": 4,
+          "marks_per_question": 1.0,
+          "wrong_marks": []
+        },
+        {
+          "question_type": "short_answer",
+          "expected": 3,
+          "generated": 3,
+          "marks_per_question": 2.0,
+          "wrong_marks": []
+        },
+        {
+          "question_type": "long_answer",
+          "expected": 2,
+          "generated": 2,
+          "marks_per_question": 5.0,
+          "wrong_marks": []
+        }
+      ]
+    },
+    "marks": {
+      "passed": false,
+      "expected_total_marks": 21.0,
+      "actual_total_marks": 20.0
+    },
+    "schema_and_quality": {
+      "passed": true,
+      "errors": []
+    },
+    "answers": {
+      "passed": true,
+      "issues": [],
+      "mcq_independently_verified": 4
+    },
+    "duplicates": {
+      "passed": true,
+      "pairs": []
+    },
+    "source_references": {
+      "passed": true,
+      "issues": []
+    },
+    "all_passed": false
+  },
+  "processing_time_seconds": 651.33,
+  "output_file": "D:\\Major Project\\Anti Pro\\intelliassess\\ai-service\\outputs\\partial_questions_20261127_003722_INCOMPLETE.json",
+  "limitations": [
+    "Answers are produced by a local 3B-parameter LLM. They are grounded in and checked against the source passage (MCQ keys independently re-derived, model-answer term overlap, chemical-equation balance), but correctness is not guaranteed — teacher review is required before use.",
+    "Difficulty is controlled through the prompt (Bloom-level guidance); it is not measured."
+  ]
+}

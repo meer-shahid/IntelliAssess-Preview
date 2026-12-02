@@ -1,0 +1,161 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-12-02T11:12:37.032672",
+  "execution_status": "failed",
+  "input_document": "extracted_content.json",
+  "source_document": "class 5.pdf",
+  "class": "Class 5",
+  "subject": "Mathematics",
+  "difficulty": "easy",
+  "difficulty_distribution": null,
+  "llm_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "api_request_made": true,
+    "api_request_succeeded": true,
+    "fallback_invoked": false,
+    "fallback_reason": null,
+    "token_usage": {
+      "prompt_tokens": 9187,
+      "completion_tokens": 2718,
+      "total_tokens": 11905
+    },
+    "llm_calls": 15,
+    "request_duration_seconds": 1706.77,
+    "wall_clock_seconds": 1709.02,
+    "generation_strategy": "per-type batches, one grounded question per request, validated before acceptance",
+    "batch_count": 3,
+    "retries": 11
+  },
+  "curriculum_chapters": [
+    "Chapter 1: 5-digit numbers",
+    "Chapter 2: Addition",
+    "Chapter 3: Subtraction",
+    "Chapter 4: Factors and multiples",
+    "Chapter 5: Fractions",
+    "Chapter 6: Angles",
+    "Chapter 7: Circles",
+    "Chapter 8: Length",
+    "Chapter 9: Perimeter and Area",
+    "Chapter 10: Data Handling"
+  ],
+  "total_requested": 4,
+  "total_generated": 2,
+  "total_marks": 2.0,
+  "exact_count_matched": false,
+  "quality_validation_passed": false,
+  "processing_time_seconds": 1711.47,
+  "section_breakdown": {
+    "mcq": {
+      "expected": 1,
+      "generated": 1,
+      "marks_per_question": 1.0
+    },
+    "short_answer": {
+      "expected": 2,
+      "generated": 1,
+      "marks_per_question": 1.0
+    },
+    "long_answer": {
+      "expected": 1,
+      "generated": 0,
+      "marks_per_question": 3.0
+    }
+  },
+  "duplicate_count": 0,
+  "status": "draft",
+  "questions": [
+    {
+      "question_ref": "MCQ_1",
+      "question_text": "What is the name of the exercise that involves arranging numbers in descending order?",
+      "question_type": "mcq",
+      "difficulty": "easy",
+      "marks": 1.0,
+      "unit_name": "Chapter 1: 5-digit numbers",
+      "topic_name": "digit numbers",
+      "learning_objective": "Understand digit numbers",
+      "source_chapter": "Chapter 1: 5-digit numbers",
+      "source_topic": "digit numbers",
+      "source_document": "class 5.pdf",
+      "source_page_number": 23,
+      "source_passage": "Example 2 Arranging 5-digit numbers in descending order Write 57,093, 52,169, 54,917, 57,298, 58,791 in descending order. w First, compare the digits in ten thousands place. If the digits in ten thousands place are same, then compare the digits in thousands place. w Arrange the given numbers in descending order. 58,791; 57,298; 57,093; 54,917; 52,169 are in descending order. Exercise 1.1 I. Insert commas at appropriate places in the following numbers. Write in words. 1) 32894 2) 18415 3) 99999 4) 40003 II. Write the following numbers in figures using commas. 1) Forty five thousand six hundred eighteen. 2) Eighty two thousand three. 3) Thirteen thousand seven hundred nine. 4) Ninety four thousand three hundred fourteen. III.",
+      "explanation": "Exercise 1.1 is the exercise that involves arranging numbers in descending order as mentioned in the textbook.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Exercise 1.2"
+        },
+        {
+          "key": "B",
+          "text": "Exercise 1.1"
+        },
+        {
+          "key": "C",
+          "text": "Exercise 2.1"
+        },
+        {
+          "key": "D",
+          "text": "Exercise 3.1"
+        }
+      ],
+      "correct_answer": "B",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 1.0,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "B",
+          "answer_key": "B",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 3,
+        "seconds": 128.8,
+        "passage_reselected": true
+      }
+    },
+    {
+      "question_ref": "SA_2",
+      "question_text": "Find the number of boys in the schools if the total number of students is 5,728 and the number of girls is 3,572. What is the key point to solve this? What is the calculation to find the number of boys?",
+      "question_type": "short_answer",
+      "difficulty": "easy",
+      "marks": 1.0,
+      "unit_name": "Chapter 3: Subtraction",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Subtraction",
+      "source_chapter": "Chapter 3: Subtraction",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 36,
+      "source_passage": "2) The total number of students of standard five in all the schools of a taluk is 5,728. If the number of girls is 3,572, find the number of boys in the schools. 3) Sanjeev has ` 8,524. He donated ` 2,937 to an orphanage charitable trust. How much amount is left with him ? Subtraction of 5-digit numbers without borrowing. Subtraction of 5-digit numbers is the same as that of subtraction of 4-digit numbers. Recall that the digits are subtracted in this order – units, tens, hundreds, thousands and ten thousands. Example 1 Find the difference between 75,389 and 32,174 Let us represent subtraction of these two numbers through pictures as shown below. Ten Thousands Hundreds Tens Units Thousands =",
+      "explanation": "The key concept is to use subtraction to find the difference between the total number of students and the number of girls.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "The number of boys is 2,156. The key point is to subtract the number of girls from the total number of students. Calculation: 5,728 - 3,572 = 2,156.",
+      "marking_points": [
+        "Subtraction of two numbers to find the difference.",
+        "Subtracting the number of girls from the total number of students to find the number of boys.",
+        "Calculation of 5-digit numbers without borrowing."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.833,
+        "calculations_verified": [
+          "5,728 - 3,572 = 2,156"
+        ],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 2,
+        "seconds": 81.3,
+        "passage_reselected": false
+      }
+    }
+  ]
+}

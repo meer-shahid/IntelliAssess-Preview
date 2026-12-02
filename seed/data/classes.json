@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Class 9",
+    "grade": 9,
+    "description": "Secondary education — Class 9. Foundation year for board preparation.",
+    "isActive": true
+  },
+  {
+    "name": "Class 10",
+    "grade": 10,
+    "description": "Secondary education — Class 10. Final board examination year.",
+    "isActive": true
+  }
+]

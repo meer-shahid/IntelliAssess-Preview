@@ -1,0 +1,169 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-11-23T00:28:44.642117",
+  "input_document": "extracted_content_20261120_004840.json",
+  "class": "Class 5",
+  "subject": "Mathematics",
+  "difficulty": "mixed",
+  "difficulty_distribution": {
+    "easy": 34,
+    "medium": 33,
+    "hard": 33
+  },
+  "total_requested": 10,
+  "total_generated": 5,
+  "exact_count_matched": false,
+  "processing_time_seconds": 2.43,
+  "section_breakdown": {
+    "mcq": {
+      "expected": 5,
+      "generated": 3,
+      "marks_per_question": 1.0
+    },
+    "short_answer": {
+      "expected": 3,
+      "generated": 1,
+      "marks_per_question": 2.0
+    },
+    "long_answer": {
+      "expected": 2,
+      "generated": 1,
+      "marks_per_question": 5.0
+    }
+  },
+  "duplicate_count": 0,
+  "status": "draft",
+  "questions": [
+    {
+      "question_ref": "MCQ_1",
+      "question_text": "What is the place value of 6 in the number 46,782?",
+      "question_type": "mcq",
+      "unit_name": "Unit 1: 5-digit numbers",
+      "topic_name": "Unit 1: 5-digit numbers",
+      "learning_objective": "Demonstrate understanding of Unit 1: 5-digit numbers",
+      "difficulty": "easy",
+      "marks": 1.0,
+      "options": [
+        {
+          "key": "A",
+          "text": "6,000"
+        },
+        {
+          "key": "B",
+          "text": "600"
+        },
+        {
+          "key": "C",
+          "text": "60"
+        },
+        {
+          "key": "D",
+          "text": "60,000"
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "explanation": "In 46,782, the digit 6 is in the thousands place, so its place value is 6 × 1,000 = 6,000.",
+      "source_document": "class 5.pdf",
+      "source_page_number": 11
+    },
+    {
+      "question_ref": "MCQ_2",
+      "question_text": "Which of the following is the standard form of 30,000 + 5,000 + 400 + 20 + 8?",
+      "question_type": "mcq",
+      "unit_name": "Unit 1: 5-digit numbers",
+      "topic_name": "Unit 1: 5-digit numbers",
+      "learning_objective": "Demonstrate understanding of Unit 1: 5-digit numbers",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "options": [
+        {
+          "key": "A",
+          "text": "35,248"
+        },
+        {
+          "key": "B",
+          "text": "34,528"
+        },
+        {
+          "key": "C",
+          "text": "53,428"
+        },
+        {
+          "key": "D",
+          "text": "35,428"
+        }
+      ],
+      "correct_answer": "D",
+      "answer_guidance": null,
+      "explanation": "Adding the place values: 30,000 + 5,000 + 400 + 20 + 8 gives 35,428.",
+      "source_document": "class 5.pdf",
+      "source_page_number": 11
+    },
+    {
+      "question_ref": "MCQ_3",
+      "question_text": "Which symbol correctly compares the numbers: 64,520 _____ 64,250?",
+      "question_type": "mcq",
+      "unit_name": "Unit 1: 5-digit numbers",
+      "topic_name": "Unit 1: 5-digit numbers",
+      "learning_objective": "Demonstrate understanding of Unit 1: 5-digit numbers",
+      "difficulty": "hard",
+      "marks": 1.0,
+      "options": [
+        {
+          "key": "A",
+          "text": "="
+        },
+        {
+          "key": "B",
+          "text": "+"
+        },
+        {
+          "key": "C",
+          "text": ">"
+        },
+        {
+          "key": "D",
+          "text": "<"
+        }
+      ],
+      "correct_answer": "C",
+      "answer_guidance": null,
+      "explanation": "Both numbers have 6 ten-thousands and 4 thousands, but 5 hundreds is greater than 2 hundreds. Therefore, 64,520 > 64,250.",
+      "source_document": "class 5.pdf",
+      "source_page_number": 11
+    },
+    {
+      "question_ref": "SA_1",
+      "question_text": "Write the number 58,409 in words and also write its expanded form.",
+      "question_type": "short_answer",
+      "unit_name": "Unit 1: 5-digit numbers",
+      "topic_name": "Unit 1: 5-digit numbers",
+      "learning_objective": "Read and write 5-digit numbers in words and expanded form",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "1. In words: Fifty-eight thousand four hundred and nine (1 mark). 2. Expanded form: 50,000 + 8,000 + 400 + 0 + 9 (or 50,000 + 8,000 + 400 + 9) (1 mark).",
+      "explanation": null,
+      "source_document": "class 5.pdf",
+      "source_page_number": 11
+    },
+    {
+      "question_ref": "LA_1",
+      "question_text": "Using the digits 6, 2, 8, 0, 4 without repetition: (a) Write the greatest 5-digit number. (b) Write the smallest 5-digit number. (c) Find the difference between the place value of 8 in both numbers.",
+      "question_type": "long_answer",
+      "unit_name": "Unit 1: 5-digit numbers",
+      "topic_name": "Unit 1: 5-digit numbers",
+      "learning_objective": "Form greatest and smallest 5-digit numbers and analyze place values",
+      "difficulty": "hard",
+      "marks": 5.0,
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Marking Criteria: (a) Greatest 5-digit number: 86,420 (1.5 marks). (b) Smallest 5-digit number: 20,468 (1.5 marks; 0 cannot be leading). (c) Place value of 8 in greatest number = 80,000; in smallest = 8; difference = 80,000 - 8 = 79,992 (2 marks).",
+      "explanation": null,
+      "source_document": "class 5.pdf",
+      "source_page_number": 11
+    }
+  ]
+}

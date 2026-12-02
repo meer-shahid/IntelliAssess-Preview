@@ -1,0 +1,49 @@
+{
+  "algorithm": "Algorithm 2",
+  "timestamp": "2026-11-26T10:25:18.333258",
+  "execution_status": "failed",
+  "input_document": "extracted_content_20261126_070306.json",
+  "class": "Class 10",
+  "subject": "Science",
+  "difficulty": "medium",
+  "requested_counts": {
+    "mcq": 5,
+    "short_answer": 3,
+    "long_answer": 2
+  },
+  "generated_counts": {},
+  "marks_distribution": {
+    "mcq": {
+      "marks_per_question": 1.0,
+      "total_marks": 5.0
+    },
+    "short_answer": {
+      "marks_per_question": 2.0,
+      "total_marks": 6.0
+    },
+    "long_answer": {
+      "marks_per_question": 5.0,
+      "total_marks": 10.0
+    }
+  },
+  "detected_chapters": [
+    "Chapter 1: Chemical Reactions and Equations",
+    "Chapter 2: Acids, Bases and Salts",
+    "Chapter 3: Metals and Non-metals",
+    "Chapter 6: Life Processes",
+    "Chapter 7: Control and Coordination",
+    "Chapter 12: Electricity",
+    "Chapter 13: Magnetic Effects of Electric Current",
+    "Chapter 15: Our Environment"
+  ],
+  "detected_topics_count": 85,
+  "llm_provider": "ollama",
+  "llm_model": "qwen2.5:3b",
+  "api_request_made": true,
+  "retries": 0,
+  "quality_validation_status": "not_run",
+  "duplicate_count": 0,
+  "processing_time_seconds": 301.24,
+  "output_filename": null,
+  "error": "Ollama API request failed (ollama/qwen2.5:3b) after 300.333s: "
+}

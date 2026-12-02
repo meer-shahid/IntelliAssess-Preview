@@ -1,0 +1,346 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-11-27T10:37:42.705919",
+  "input_document": "extracted_content_20261127_000904.json",
+  "source_document": "class 5.pdf",
+  "class": "Class 5",
+  "subject": "Mathematics",
+  "difficulty": "easy",
+  "difficulty_distribution": null,
+  "requested_counts": {
+    "mcq": 5,
+    "short_answer": 1,
+    "long_answer": 1
+  },
+  "marks_distribution": {
+    "mcq": {
+      "marks_per_question": 1.0,
+      "total_marks": 5.0
+    },
+    "short_answer": {
+      "marks_per_question": 2.0,
+      "total_marks": 2.0
+    },
+    "long_answer": {
+      "marks_per_question": 3.0,
+      "total_marks": 3.0
+    }
+  },
+  "total_requested": 7,
+  "total_marks_requested": 10.0,
+  "stage_1": {
+    "pages_loaded": 160,
+    "passages_segmented": 177
+  },
+  "stage_2": {
+    "chapters": [
+      {
+        "chapter": "Chapter 1: 5-digit numbers",
+        "pdf_pages": [
+          10,
+          24
+        ],
+        "topics_identified": 7,
+        "topics_located": [
+          "digit numbers"
+        ]
+      },
+      {
+        "chapter": "Chapter 2: Addition",
+        "pdf_pages": [
+          25,
+          33
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 3: Subtraction",
+        "pdf_pages": [
+          34,
+          46
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 4: Factors and multiples",
+        "pdf_pages": [
+          47,
+          56
+        ],
+        "topics_identified": 6,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 5: Fractions",
+        "pdf_pages": [
+          57,
+          77
+        ],
+        "topics_identified": 2,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 6: Angles",
+        "pdf_pages": [
+          78,
+          94
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 7: Circles",
+        "pdf_pages": [
+          95,
+          103
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 8: Length",
+        "pdf_pages": [
+          104,
+          112
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 9: Perimeter and Area",
+        "pdf_pages": [
+          113,
+          134
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 10: Data Handling",
+        "pdf_pages": [
+          135,
+          152
+        ],
+        "topics_identified": 5,
+        "topics_located": []
+      }
+    ],
+    "topics_identified": 38,
+    "topics_located": 1,
+    "page_range_correction": {
+      "applied": false,
+      "verified_openers": 0
+    }
+  },
+  "stage_3": {
+    "primary_passages": 30,
+    "reserve_passages": 75
+  },
+  "llm_provider": "ollama",
+  "llm_model": "qwen2.5:3b",
+  "llm_health_check": {
+    "reachable": true,
+    "model_installed": true,
+    "installed_models": [
+      "qwen2.5:3b"
+    ],
+    "latency_seconds": 0.385
+  },
+  "execution_status": "failed",
+  "llm_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "api_request_made": true,
+    "api_request_succeeded": true,
+    "fallback_invoked": false,
+    "fallback_reason": null,
+    "token_usage": {
+      "prompt_tokens": 11974,
+      "completion_tokens": 2452,
+      "total_tokens": 14426
+    },
+    "llm_calls": 20,
+    "request_duration_seconds": 694.73,
+    "wall_clock_seconds": 694.87,
+    "generation_strategy": "per-type batches, one grounded question per request, validated before acceptance",
+    "batch_count": 3,
+    "retries": 8
+  },
+  "generated_counts": {
+    "mcq": 4,
+    "short_answer": 1,
+    "long_answer": 1
+  },
+  "total_generated": 6,
+  "total_marks": 9.0,
+  "batch_reports": [
+    {
+      "batch": 1,
+      "question_type": "mcq",
+      "requested": 5,
+      "generated": 4,
+      "marks_per_question": 1.0,
+      "status": "failed",
+      "duration_seconds": 591.04,
+      "llm_calls": 18,
+      "completion_tokens": 2059,
+      "rejected_attempts": [
+        {
+          "question_ref": "MCQ_1",
+          "attempt": 1,
+          "page": 15,
+          "chapter": "Chapter 1: 5-digit numbers",
+          "reason": "answer key B not confirmed: independent re-derivation chose A (ambiguous question or wrong key)",
+          "rejected_question": "What is the smallest 5-digit number?",
+          "rejected_answer": "The textbook states that the greatest 5-digit number is 99,999. When one is added to this, the smallest 5-digit number is 10,000."
+        },
+        {
+          "question_ref": "MCQ_1",
+          "attempt": 2,
+          "page": 15,
+          "chapter": "Chapter 1: 5-digit numbers",
+          "reason": "answer uses numbers not found in the source passage or question and not derived by a verified calculation: ['100000']",
+          "rejected_question": "What is the greatest 5-digit number?",
+          "rejected_answer": "The textbook states that the greatest number is 99,999, and when one is added to it, the greatest 5-digit number becomes 100,000."
+        },
+        {
+          "question_ref": "MCQ_2",
+          "attempt": 1,
+          "page": 25,
+          "chapter": "Chapter 2: Addition",
+          "reason": "answer uses numbers not found in the source passage or question and not derived by a verified calculation: ['4000', '70600', '74600']",
+          "rejected_question": "What is the next number in the sequence 58,600, 62,600, 66,600, _____, _____?",
+          "rejected_answer": "The sequence increases by 4,000 each time. The next numbers are 70,600 and 74,600."
+        },
+        {
+          "question_ref": "MCQ_2",
+          "attempt": 2,
+          "page": 25,
+          "chapter": "Chapter 2: Addition",
+          "reason": "answer choices were written inside the question stem",
+          "rejected_question": "What is the next number in the sequence 58,600, 62,600, 66,600, _____, 74,600? A) 68,600 B) 70,600 C) 72,600 D) 74,600?",
+          "rejected_answer": "The sequence increases by 4,000 each time."
+        },
+        {
+          "question_ref": "MCQ_4",
+          "attempt": 1,
+          "page": 47,
+          "chapter": "Chapter 4: Factors and multiples",
+          "reason": "explanation computes 57875 but the answer key option is '58,895' (answer key contradicts its own working)",
+          "rejected_question": "What is the total number of mobile phones manufactured by the factory in November and December combined?",
+          "rejected_answer": "The factory manufactures 23,715 mobiles in November and 34,160 in December. Total = 23,715 + 34,160 = 57,875."
+        },
+        {
+          "question_ref": "MCQ_4",
+          "attempt": 2,
+          "page": 47,
+          "chapter": "Chapter 4: Factors and multiples",
+          "reason": "answer choices were written inside the question stem",
+          "rejected_question": "What is the total cost of Mrs. Anita's purchases? A) 57,895 B) 58,895 C) 59,895 D) 57,985.",
+          "rejected_answer": "Mrs. Anita purchased a colour T.V. for 13,538 and a refrigerator for 16,990."
+        },
+        {
+          "question_ref": "MCQ_4",
+          "attempt": 3,
+          "page": 50,
+          "chapter": "Chapter 4: Factors and multiples",
+          "reason": "answer key C not confirmed: independent re-derivation chose D (ambiguous question or wrong key)",
+          "rejected_question": "What term describes 12 with respect to 1, 2, 3, 4, 6, and 12?",
+          "rejected_answer": "1, 2, 3, 4, 6, and 12 are all factors of 12. The correct option is the one that describes 12 with respect to these factors."
+        },
+        {
+          "question_ref": "MCQ_4",
+          "attempt": 4,
+          "page": 47,
+          "chapter": "Chapter 4: Factors and multiples",
+          "reason": "answer uses numbers not found in the source passage or question and not derived by a verified calculation: ['35375']",
+          "rejected_question": "How many uniforms were distributed to schools of two taluks?",
+          "rejected_answer": "The textbook states that 12,372 and 23,003 uniforms were distributed to schools of two taluks."
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "question_type": "short_answer",
+      "requested": 1,
+      "generated": 1,
+      "marks_per_question": 2.0,
+      "status": "success",
+      "duration_seconds": 38.52,
+      "llm_calls": 1,
+      "completion_tokens": 130,
+      "rejected_attempts": []
+    },
+    {
+      "batch": 3,
+      "question_type": "long_answer",
+      "requested": 1,
+      "generated": 1,
+      "marks_per_question": 3.0,
+      "status": "success",
+      "duration_seconds": 65.3,
+      "llm_calls": 1,
+      "completion_tokens": 263,
+      "rejected_attempts": []
+    }
+  ],
+  "final_validation": {
+    "exact_counts": {
+      "passed": false,
+      "sections": [
+        {
+          "question_type": "mcq",
+          "expected": 5,
+          "generated": 4,
+          "marks_per_question": 1.0,
+          "wrong_marks": []
+        },
+        {
+          "question_type": "short_answer",
+          "expected": 1,
+          "generated": 1,
+          "marks_per_question": 2.0,
+          "wrong_marks": []
+        },
+        {
+          "question_type": "long_answer",
+          "expected": 1,
+          "generated": 1,
+          "marks_per_question": 3.0,
+          "wrong_marks": []
+        }
+      ]
+    },
+    "marks": {
+      "passed": false,
+      "expected_total_marks": 10.0,
+      "actual_total_marks": 9.0
+    },
+    "schema_and_quality": {
+      "passed": true,
+      "errors": []
+    },
+    "answers": {
+      "passed": true,
+      "issues": [],
+      "mcq_independently_verified": 4
+    },
+    "duplicates": {
+      "passed": true,
+      "pairs": []
+    },
+    "source_references": {
+      "passed": true,
+      "issues": []
+    },
+    "all_passed": false
+  },
+  "processing_time_seconds": 697.18,
+  "output_file": "D:\\Major Project\\Anti Pro\\intelliassess\\ai-service\\outputs\\partial_questions_20261127_102605_INCOMPLETE.json",
+  "limitations": [
+    "Answers are produced by a local 3B-parameter LLM. They are grounded in and checked against the source passage (MCQ keys independently re-derived, model-answer term overlap, chemical-equation balance), but correctness is not guaranteed — teacher review is required before use.",
+    "Difficulty is controlled through the prompt (Bloom-level guidance); it is not measured."
+  ]
+}

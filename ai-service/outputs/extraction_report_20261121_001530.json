@@ -1,0 +1,52 @@
+{
+  "algorithm": "Algorithm 1 — OCR-Based Content Extraction",
+  "timestamp": "2026-11-21T00:14:53.090432",
+  "processing_time_seconds": 9.47,
+  "document": {
+    "name": "Class 10- Science.pdf",
+    "path": "D:\\Major Project\\Sources\\Class 10- Science.pdf",
+    "format": "PDF",
+    "mime_type": "application/pdf"
+  },
+  "pages": {
+    "total": 156,
+    "successfully_processed": 156,
+    "empty": 0,
+    "failed": 0,
+    "text_based": 154,
+    "scanned": 2,
+    "ocr_processed": 2
+  },
+  "ocr": {
+    "available": true,
+    "pytesseract_installed": true,
+    "binary_found": true,
+    "version": "5.5.3.20260724",
+    "binary_path": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+    "languages": [
+      "eng",
+      "osd"
+    ],
+    "used": true,
+    "pages_requiring_ocr": [
+      72,
+      73
+    ],
+    "pages_ocr_failed": [],
+    "average_ocr_confidence": 0.943,
+    "status_message": "Tesseract OCR 5.5.3.20260724 available at 'C:\\Program Files\\Tesseract-OCR\\tesseract.exe' (languages: eng, osd)."
+  },
+  "extraction": {
+    "methods_used": [
+      "ocr_tesseract",
+      "pymupdf_text"
+    ],
+    "total_extracted_characters": 336670,
+    "completion_rate": 1.0,
+    "confidence_score": 0.943,
+    "confidence_metric": "tesseract_word_confidence_average"
+  },
+  "warnings": [],
+  "errors": [],
+  "final_status": "success"
+}

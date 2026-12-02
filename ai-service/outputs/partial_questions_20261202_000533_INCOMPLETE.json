@@ -1,0 +1,198 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-12-02T00:14:36.812479",
+  "execution_status": "failed",
+  "input_document": "extracted_content.json",
+  "source_document": "class 5.pdf",
+  "class": "class 5",
+  "subject": "Mathematics",
+  "difficulty": "medium",
+  "difficulty_distribution": null,
+  "llm_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "api_request_made": true,
+    "api_request_succeeded": true,
+    "fallback_invoked": false,
+    "fallback_reason": null,
+    "token_usage": {
+      "prompt_tokens": 8219,
+      "completion_tokens": 2516,
+      "total_tokens": 10735
+    },
+    "llm_calls": 12,
+    "request_duration_seconds": 540.72,
+    "wall_clock_seconds": 540.77,
+    "generation_strategy": "per-type batches, one grounded question per request, validated before acceptance",
+    "batch_count": 3,
+    "retries": 7
+  },
+  "curriculum_chapters": [
+    "Chapter 1: 5-digit numbers",
+    "Chapter 2: Addition",
+    "Chapter 3: Subtraction",
+    "Chapter 4: Factors and multiples",
+    "Chapter 5: Fractions",
+    "Chapter 6: Angles",
+    "Chapter 7: Circles",
+    "Chapter 8: Length",
+    "Chapter 9: Perimeter and Area",
+    "Chapter 10: Data Handling"
+  ],
+  "total_requested": 4,
+  "total_generated": 3,
+  "total_marks": 9.0,
+  "exact_count_matched": false,
+  "quality_validation_passed": false,
+  "processing_time_seconds": 542.94,
+  "section_breakdown": {
+    "mcq": {
+      "expected": 2,
+      "generated": 1,
+      "marks_per_question": 1.0
+    },
+    "short_answer": {
+      "expected": 1,
+      "generated": 1,
+      "marks_per_question": 3.0
+    },
+    "long_answer": {
+      "expected": 1,
+      "generated": 1,
+      "marks_per_question": 5.0
+    }
+  },
+  "duplicate_count": 0,
+  "status": "draft",
+  "questions": [
+    {
+      "question_ref": "MCQ_2",
+      "question_text": "Which number is greater, 44,444 or 44,044?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 2: Addition",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Addition",
+      "source_chapter": "Chapter 2: Addition",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 25,
+      "source_passage": "3) 88,888, 78,888, 68,888, , . 4) 30,453, 36,453, 39,453, . 5) 58,600, 62,600, 66,600, , . VIII. Write the following numbers in increasing order (Ascending order) 1) 30,435, 70,533, 20,411, 40,623. 2) 44,444, 44,044, 40,444, 40,044. 3) 63,841, 63,481, 63,148, 63,184. 4) 50,060, 50,500, 55,000, 50,006. 5) 20,325, 20,825, 20,302, 20,413. IX. Write the following numbers in decreasing order (Descending order) 1) 23,456 , 34,567, 12,345, 45,678. 2) 40,564 , 45,064, 45,604, 40,456. 3) 12,344, 12,340, 12,304, 13,244. 4) 77,770, 77,077, 77,777, 70,777. 5) 61,234, 62,134, 21,364, 12,364. X. Compare the following given numbers. Write =, > or < sign in the blanks. 1) 52,085. 2) 46,431 43,613. 3) 15,662 24,672. 4) 74,312 76,312. 5) 81,884 81,365.",
+      "explanation": "44,444 is greater because it has a higher digit in the ten-thousands place than 44,044.",
+      "options": [
+        {
+          "key": "A",
+          "text": "44,044"
+        },
+        {
+          "key": "B",
+          "text": "44,440"
+        },
+        {
+          "key": "C",
+          "text": "44,004"
+        },
+        {
+          "key": "D",
+          "text": "44,444"
+        }
+      ],
+      "correct_answer": "D",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.0,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "D",
+          "answer_key": "D",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 73.1,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "SA_1",
+      "question_text": "Find the number of boys in the schools if the total number of students is 5,728 and the number of girls is 3,572. Show your calculation steps. How many boys are there? ___________.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 3.0,
+      "unit_name": "Chapter 3: Subtraction",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Subtraction",
+      "source_chapter": "Chapter 3: Subtraction",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 36,
+      "source_passage": "2) The total number of students of standard five in all the schools of a taluk is 5,728. If the number of girls is 3,572, find the number of boys in the schools. 3) Sanjeev has ` 8,524. He donated ` 2,937 to an orphanage charitable trust. How much amount is left with him ? Subtraction of 5-digit numbers without borrowing. Subtraction of 5-digit numbers is the same as that of subtraction of 4-digit numbers. Recall that the digits are subtracted in this order – units, tens, hundreds, thousands and ten thousands. Example 1 Find the difference between 75,389 and 32,174 Let us represent subtraction of these two numbers through pictures as shown below. Ten Thousands Hundreds Tens Units Thousands =",
+      "explanation": "The textbook explains how to subtract large numbers, which we used to find the number of boys.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "To find the number of boys, we subtract the number of girls from the total number of students. Total students = 5,728, and girls = 3,572. So, boys = 5,728 - 3,572 = 2,156. There are 2,156 boys in the schools.",
+      "marking_points": [
+        "Understand subtraction of 5-digit numbers",
+        "Apply subtraction to find the number of boys",
+        "Perform the calculation correctly"
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 1.0,
+        "calculations_verified": [
+          "5,728 - 3,572 = 2,156"
+        ],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 2,
+        "seconds": 69.2,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "LA_1",
+      "question_text": "What are factors of a number? Explain the process of finding factors of a number using the example provided.",
+      "question_type": "long_answer",
+      "difficulty": "medium",
+      "marks": 5.0,
+      "unit_name": "Chapter 4: Factors and multiples",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Factors and multiples",
+      "source_chapter": "Chapter 4: Factors and multiples",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 48,
+      "source_passage": "Unit - 4 FACTORS AND MULTIPLES After studying this unit you can, n explain the meaning of factors of a given number, n identify factors of a given number, n find the factors of a given number, n draw tree diagram to represent the factors of a given number, n explain the meaning of multiples of a given number, n find the multiples of a given number, n identify multiples of a given number. Factors and Multiples of a number Example 1 Consider the game called “grouping together.” There are twelve students in the game. Students are moving in a circular path. A number is announced. Students make groups having the number of members announced. Students who form groups with more or less than the announced number are treated as out.",
+      "explanation": "The answer relies on the concepts of factors and multiples as explained in the textbook.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Factors of a number are numbers that can be multiplied together to get the original number. To find the factors of a given number, list all the numbers that can divide the given number without leaving a remainder. For example, to find the factors of 12, we list numbers that can divide 12 evenly: 1, 2, 3, 4, 6, 12. The passage explains this by using the example of 12 students in a game where students form groups of a number announced. The factors of 12 are 1, 2, 3, 4, 6, and 12. The concepts from the passage that are used here are 'factors of a given number' and 'identify factors of a given number'.",
+      "marking_points": [
+        "Identifying factors of a number",
+        "Finding factors of 12 using the example provided in the passage",
+        "Using the tree diagram method to represent factors of a number",
+        "Understanding the concept of grouping students based on the number announced"
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.529,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 3,
+        "seconds": 246.8,
+        "passage_reselected": true
+      }
+    }
+  ]
+}

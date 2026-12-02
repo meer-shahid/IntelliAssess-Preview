@@ -1,0 +1,310 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-11-26T12:32:18.075104",
+  "input_document": "extracted_content_20261120_020014.json",
+  "source_document": "class 5.pdf",
+  "class": "Class 10",
+  "subject": "Science",
+  "difficulty": "medium",
+  "difficulty_distribution": null,
+  "requested_counts": {
+    "mcq": 5,
+    "short_answer": 3,
+    "long_answer": 2
+  },
+  "marks_distribution": {
+    "mcq": {
+      "marks_per_question": 1.0,
+      "total_marks": 5.0
+    },
+    "short_answer": {
+      "marks_per_question": 2.0,
+      "total_marks": 6.0
+    },
+    "long_answer": {
+      "marks_per_question": 5.0,
+      "total_marks": 10.0
+    }
+  },
+  "total_requested": 10,
+  "total_marks_requested": 21.0,
+  "stage_1": {
+    "pages_loaded": 160,
+    "passages_segmented": 177
+  },
+  "stage_2": {
+    "chapters": [
+      {
+        "chapter": "Chapter 1: 5-digit numbers",
+        "pdf_pages": [
+          10,
+          24
+        ],
+        "topics_identified": 7,
+        "topics_located": [
+          "digit numbers"
+        ]
+      },
+      {
+        "chapter": "Chapter 2: Addition",
+        "pdf_pages": [
+          25,
+          33
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 3: Subtraction",
+        "pdf_pages": [
+          34,
+          46
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 4: Factors and multiples",
+        "pdf_pages": [
+          47,
+          56
+        ],
+        "topics_identified": 6,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 5: Fractions",
+        "pdf_pages": [
+          57,
+          77
+        ],
+        "topics_identified": 2,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 6: Angles",
+        "pdf_pages": [
+          78,
+          94
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 7: Circles",
+        "pdf_pages": [
+          95,
+          103
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 8: Length",
+        "pdf_pages": [
+          104,
+          112
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 9: Perimeter and Area",
+        "pdf_pages": [
+          113,
+          134
+        ],
+        "topics_identified": 3,
+        "topics_located": []
+      },
+      {
+        "chapter": "Chapter 10: Data Handling",
+        "pdf_pages": [
+          135,
+          152
+        ],
+        "topics_identified": 5,
+        "topics_located": []
+      }
+    ],
+    "topics_identified": 38,
+    "topics_located": 1,
+    "page_range_correction": {
+      "applied": false,
+      "verified_openers": 0
+    }
+  },
+  "stage_3": {
+    "primary_passages": 30,
+    "reserve_passages": 75
+  },
+  "llm_provider": "ollama",
+  "llm_model": "qwen2.5:3b",
+  "llm_health_check": {
+    "reachable": true,
+    "model_installed": true,
+    "installed_models": [
+      "qwen2.5:3b"
+    ],
+    "latency_seconds": 0.408
+  },
+  "execution_status": "success",
+  "llm_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "api_request_made": true,
+    "api_request_succeeded": true,
+    "fallback_invoked": false,
+    "fallback_reason": null,
+    "token_usage": {
+      "prompt_tokens": 11989,
+      "completion_tokens": 3574,
+      "total_tokens": 15563
+    },
+    "llm_calls": 22,
+    "request_duration_seconds": 855.13,
+    "wall_clock_seconds": 855.29,
+    "generation_strategy": "per-type batches, one grounded question per request, validated before acceptance",
+    "batch_count": 3,
+    "retries": 5
+  },
+  "generated_counts": {
+    "mcq": 5,
+    "short_answer": 3,
+    "long_answer": 2
+  },
+  "total_generated": 10,
+  "total_marks": 21.0,
+  "batch_reports": [
+    {
+      "batch": 1,
+      "question_type": "mcq",
+      "requested": 5,
+      "generated": 5,
+      "marks_per_question": 1.0,
+      "status": "success",
+      "duration_seconds": 529.87,
+      "llm_calls": 16,
+      "completion_tokens": 2016,
+      "rejected_attempts": [
+        {
+          "question_ref": "MCQ_1",
+          "attempt": 1,
+          "page": 15,
+          "chapter": "Chapter 1: 5-digit numbers",
+          "reason": "answer key B not confirmed: independent re-derivation chose A (ambiguous question or wrong key)"
+        },
+        {
+          "question_ref": "MCQ_1",
+          "attempt": 2,
+          "page": 15,
+          "chapter": "Chapter 1: 5-digit numbers",
+          "reason": "answer key B not confirmed: independent re-derivation chose A (ambiguous question or wrong key)"
+        },
+        {
+          "question_ref": "MCQ_5",
+          "attempt": 1,
+          "page": 58,
+          "chapter": "Chapter 5: Fractions",
+          "reason": "answer choices were written inside the question stem"
+        },
+        {
+          "question_ref": "MCQ_5",
+          "attempt": 2,
+          "page": 58,
+          "chapter": "Chapter 5: Fractions",
+          "reason": "answer choices were written inside the question stem"
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "question_type": "short_answer",
+      "requested": 3,
+      "generated": 3,
+      "marks_per_question": 2.0,
+      "status": "success",
+      "duration_seconds": 176.48,
+      "llm_calls": 4,
+      "completion_tokens": 809,
+      "rejected_attempts": [
+        {
+          "question_ref": "SA_1",
+          "attempt": 1,
+          "page": 79,
+          "chapter": "Chapter 6: Angles",
+          "reason": "question refers to 'the passage/text' instead of being a self-contained exam question"
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "question_type": "long_answer",
+      "requested": 2,
+      "generated": 2,
+      "marks_per_question": 5.0,
+      "status": "success",
+      "duration_seconds": 148.93,
+      "llm_calls": 2,
+      "completion_tokens": 749,
+      "rejected_attempts": []
+    }
+  ],
+  "final_validation": {
+    "exact_counts": {
+      "passed": true,
+      "sections": [
+        {
+          "question_type": "mcq",
+          "expected": 5,
+          "generated": 5,
+          "marks_per_question": 1.0,
+          "wrong_marks": []
+        },
+        {
+          "question_type": "short_answer",
+          "expected": 3,
+          "generated": 3,
+          "marks_per_question": 2.0,
+          "wrong_marks": []
+        },
+        {
+          "question_type": "long_answer",
+          "expected": 2,
+          "generated": 2,
+          "marks_per_question": 5.0,
+          "wrong_marks": []
+        }
+      ]
+    },
+    "marks": {
+      "passed": true,
+      "expected_total_marks": 21.0,
+      "actual_total_marks": 21.0
+    },
+    "schema_and_quality": {
+      "passed": true,
+      "errors": []
+    },
+    "answers": {
+      "passed": true,
+      "issues": [],
+      "mcq_independently_verified": 5
+    },
+    "duplicates": {
+      "passed": true,
+      "pairs": []
+    },
+    "source_references": {
+      "passed": true,
+      "issues": []
+    },
+    "all_passed": true
+  },
+  "processing_time_seconds": 857.02,
+  "output_file": "D:\\Major Project\\Anti Pro\\intelliassess\\ai-service\\outputs\\generated_questions_20261126_121801.json",
+  "limitations": [
+    "Answers are produced by a local 3B-parameter LLM. They are grounded in and checked against the source passage (MCQ keys independently re-derived, model-answer term overlap, chemical-equation balance), but correctness is not guaranteed — teacher review is required before use.",
+    "Difficulty is controlled through the prompt (Bloom-level guidance); it is not measured."
+  ]
+}

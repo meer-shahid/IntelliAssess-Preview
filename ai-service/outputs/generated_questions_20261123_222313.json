@@ -1,0 +1,279 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-11-23T22:23:13.819866",
+  "input_document": "extracted_content_20261121_001528.json",
+  "class": "Class 5",
+  "subject": "Mathematics",
+  "difficulty": "medium",
+  "difficulty_distribution": null,
+  "total_requested": 10,
+  "total_generated": 10,
+  "exact_count_matched": true,
+  "processing_time_seconds": 1.11,
+  "section_breakdown": {
+    "mcq": {
+      "expected": 5,
+      "generated": 5,
+      "marks_per_question": 1.0
+    },
+    "short_answer": {
+      "expected": 3,
+      "generated": 3,
+      "marks_per_question": 2.0
+    },
+    "long_answer": {
+      "expected": 2,
+      "generated": 2,
+      "marks_per_question": 5.0
+    }
+  },
+  "duplicate_count": 0,
+  "status": "draft",
+  "questions": [
+    {
+      "question_ref": "MCQ_1",
+      "question_text": "Which of the following statements is scientifically and conceptually accurate regarding General Curriculum in General Curriculum?",
+      "question_type": "mcq",
+      "unit_name": "General Curriculum",
+      "topic_name": "General Curriculum",
+      "learning_objective": "Demonstrate understanding of General Curriculum",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "options": [
+        {
+          "key": "A",
+          "text": "It represents the fundamental principles and verified properties of General Curriculum."
+        },
+        {
+          "key": "B",
+          "text": "It only operates when external energy is completely absent in General Curriculum."
+        },
+        {
+          "key": "C",
+          "text": "It contradicts standard empirical observations established for General Curriculum."
+        },
+        {
+          "key": "D",
+          "text": "It is an obsolete concept with no practical application in General Curriculum."
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "explanation": "According to the curriculum, General Curriculum governs the core properties and functions under study in General Curriculum.",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 1
+    },
+    {
+      "question_ref": "MCQ_2",
+      "question_text": "What is the primary role or significance of Unit 1: Chemical Reactions and Equations as taught in Unit 1: Chemical Reactions and Equations?",
+      "question_type": "mcq",
+      "unit_name": "Unit 1: Chemical Reactions and Equations",
+      "topic_name": "Unit 1: Chemical Reactions and Equations",
+      "learning_objective": "Demonstrate understanding of Unit 1: Chemical Reactions and Equations",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "options": [
+        {
+          "key": "A",
+          "text": "To explain the essential mechanisms and characteristics governing Unit 1: Chemical Reactions and Equations."
+        },
+        {
+          "key": "B",
+          "text": "To serve purely as an unverified theoretical hypothesis without observable evidence."
+        },
+        {
+          "key": "C",
+          "text": "To eliminate the need for systematic measurement in Unit 1: Chemical Reactions and Equations."
+        },
+        {
+          "key": "D",
+          "text": "To negate the established relationships between Unit 1: Chemical Reactions and Equations and its components."
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "explanation": "The study of Unit 1: Chemical Reactions and Equations provides the foundational understanding for mechanisms in Unit 1: Chemical Reactions and Equations.",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 2
+    },
+    {
+      "question_ref": "MCQ_3",
+      "question_text": "In the context of Unit 1: Chapter 1, which feature distinguishes Unit 1: Chapter 1 from related concepts?",
+      "question_type": "mcq",
+      "unit_name": "Unit 1: Chapter 1",
+      "topic_name": "Unit 1: Chapter 1",
+      "learning_objective": "Demonstrate understanding of Unit 1: Chapter 1",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "options": [
+        {
+          "key": "A",
+          "text": "Its specific operational criteria and definitional attributes within Unit 1: Chapter 1."
+        },
+        {
+          "key": "B",
+          "text": "It operates independently of any natural or mathematical laws in Unit 1: Chapter 1."
+        },
+        {
+          "key": "C",
+          "text": "It has identical behavior to all opposing mechanisms in Unit 1: Chapter 1."
+        },
+        {
+          "key": "D",
+          "text": "It cannot be measured, classified, or demonstrated experimentally."
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "explanation": "Unit 1: Chapter 1 is distinguished by its unique operational criteria and measurable attributes.",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 3
+    },
+    {
+      "question_ref": "MCQ_4",
+      "question_text": "When analyzing General Curriculum in General Curriculum, which observation is directly supported by the textbook?",
+      "question_type": "mcq",
+      "unit_name": "General Curriculum",
+      "topic_name": "General Curriculum",
+      "learning_objective": "Demonstrate understanding of General Curriculum",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "options": [
+        {
+          "key": "A",
+          "text": "Consistent outcomes aligning with the standard principles of General Curriculum."
+        },
+        {
+          "key": "B",
+          "text": "Random and unpredictable fluctuations that invalidate General Curriculum."
+        },
+        {
+          "key": "C",
+          "text": "Complete independence from any principles discussed in General Curriculum."
+        },
+        {
+          "key": "D",
+          "text": "Direct contradiction of the foundational laws of General Curriculum."
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "explanation": "Textbook analysis confirms consistent outcomes that align with the core principles of General Curriculum.",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 4
+    },
+    {
+      "question_ref": "MCQ_5",
+      "question_text": "Which of the following statements is scientifically and conceptually accurate regarding Unit 1: Chemical Reactions and Equations in Unit 1: Chemical Reactions and Equations?",
+      "question_type": "mcq",
+      "unit_name": "Unit 1: Chemical Reactions and Equations",
+      "topic_name": "Unit 1: Chemical Reactions and Equations",
+      "learning_objective": "Demonstrate understanding of Unit 1: Chemical Reactions and Equations",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "options": [
+        {
+          "key": "A",
+          "text": "It represents the fundamental principles and verified properties of Unit 1: Chemical Reactions and Equations."
+        },
+        {
+          "key": "B",
+          "text": "It only operates when external energy is completely absent in Unit 1: Chemical Reactions and Equations."
+        },
+        {
+          "key": "C",
+          "text": "It contradicts standard empirical observations established for Unit 1: Chemical Reactions and Equations."
+        },
+        {
+          "key": "D",
+          "text": "It is an obsolete concept with no practical application in Unit 1: Chemical Reactions and Equations."
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "explanation": "According to the curriculum, Unit 1: Chemical Reactions and Equations governs the core properties and functions under study in Unit 1: Chemical Reactions and Equations.",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 5
+    },
+    {
+      "question_ref": "SA_1",
+      "question_text": "Explain the core concept and definition of Unit 1: Chemical Reactions and Equations in Unit 1: Chemical Reactions and Equations. State two important characteristics.",
+      "question_type": "short_answer",
+      "unit_name": "Unit 1: Chemical Reactions and Equations",
+      "topic_name": "Unit 1: Chemical Reactions and Equations",
+      "learning_objective": "Explain key concepts and characteristics of Unit 1: Chemical Reactions and Equations",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Expected Answer Breakdown: 1. Accurate definition and conceptual explanation of Unit 1: Chemical Reactions and Equations (1.0 marks). 2. Identification of two specific characteristics, formulas, or practical textbook examples (1.0 marks).",
+      "explanation": null,
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 1
+    },
+    {
+      "question_ref": "SA_2",
+      "question_text": "Describe the operational mechanism or practical procedure of Unit 1: Chapter 1 in Unit 1: Chapter 1 with one real-world example.",
+      "question_type": "short_answer",
+      "unit_name": "Unit 1: Chapter 1",
+      "topic_name": "Unit 1: Chapter 1",
+      "learning_objective": "Explain key concepts and characteristics of Unit 1: Chapter 1",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Expected Answer Breakdown: 1. Accurate definition and conceptual explanation of Unit 1: Chapter 1 (1.0 marks). 2. Identification of two specific characteristics, formulas, or practical textbook examples (1.0 marks).",
+      "explanation": null,
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 2
+    },
+    {
+      "question_ref": "SA_3",
+      "question_text": "Compare and contrast the primary attributes of General Curriculum with related concepts in General Curriculum.",
+      "question_type": "short_answer",
+      "unit_name": "General Curriculum",
+      "topic_name": "General Curriculum",
+      "learning_objective": "Explain key concepts and characteristics of General Curriculum",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Expected Answer Breakdown: 1. Accurate definition and conceptual explanation of General Curriculum (1.0 marks). 2. Identification of two specific characteristics, formulas, or practical textbook examples (1.0 marks).",
+      "explanation": null,
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 3
+    },
+    {
+      "question_ref": "LA_1",
+      "question_text": "Provide a detailed examination of Unit 1: Chapter 1 in Unit 1: Chapter 1: (a) Define and explain the underlying principle. (b) Describe its practical significance or step-by-step application with an illustrative example.",
+      "question_type": "long_answer",
+      "unit_name": "Unit 1: Chapter 1",
+      "topic_name": "Unit 1: Chapter 1",
+      "learning_objective": "Provide comprehensive structured explanation of Unit 1: Chapter 1",
+      "difficulty": "medium",
+      "marks": 5.0,
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Comprehensive Marking Rubric: Part (a) Clear and precise definition of Unit 1: Chapter 1 with foundational principles (2.0 marks). Part (b) Detailed, step-by-step description of practical significance or procedure with accurate diagram/example (3.0 marks).",
+      "explanation": null,
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 1
+    },
+    {
+      "question_ref": "LA_2",
+      "question_text": "Comprehensive study of General Curriculum in General Curriculum: (a) State the fundamental rules or properties governing this topic. (b) Analyze two distinct scenarios or problem applications.",
+      "question_type": "long_answer",
+      "unit_name": "General Curriculum",
+      "topic_name": "General Curriculum",
+      "learning_objective": "Provide comprehensive structured explanation of General Curriculum",
+      "difficulty": "medium",
+      "marks": 5.0,
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Comprehensive Marking Rubric: Part (a) Clear and precise definition of General Curriculum with foundational principles (2.0 marks). Part (b) Detailed, step-by-step description of practical significance or procedure with accurate diagram/example (3.0 marks).",
+      "explanation": null,
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 2
+    }
+  ]
+}

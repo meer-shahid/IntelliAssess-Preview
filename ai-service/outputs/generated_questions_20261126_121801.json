@@ -1,0 +1,504 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-11-26T12:32:18.035141",
+  "execution_status": "success",
+  "input_document": "extracted_content_20261120_020014.json",
+  "source_document": "class 5.pdf",
+  "class": "Class 10",
+  "subject": "Science",
+  "difficulty": "medium",
+  "difficulty_distribution": null,
+  "llm_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "api_request_made": true,
+    "api_request_succeeded": true,
+    "fallback_invoked": false,
+    "fallback_reason": null,
+    "token_usage": {
+      "prompt_tokens": 11989,
+      "completion_tokens": 3574,
+      "total_tokens": 15563
+    },
+    "llm_calls": 22,
+    "request_duration_seconds": 855.13,
+    "wall_clock_seconds": 855.29,
+    "generation_strategy": "per-type batches, one grounded question per request, validated before acceptance",
+    "batch_count": 3,
+    "retries": 5
+  },
+  "curriculum_chapters": [
+    "Chapter 1: 5-digit numbers",
+    "Chapter 2: Addition",
+    "Chapter 3: Subtraction",
+    "Chapter 4: Factors and multiples",
+    "Chapter 5: Fractions",
+    "Chapter 6: Angles",
+    "Chapter 7: Circles",
+    "Chapter 8: Length",
+    "Chapter 9: Perimeter and Area",
+    "Chapter 10: Data Handling"
+  ],
+  "total_requested": 10,
+  "total_generated": 10,
+  "total_marks": 21.0,
+  "exact_count_matched": true,
+  "quality_validation_passed": true,
+  "processing_time_seconds": 857.02,
+  "section_breakdown": {
+    "mcq": {
+      "expected": 5,
+      "generated": 5,
+      "marks_per_question": 1.0
+    },
+    "short_answer": {
+      "expected": 3,
+      "generated": 3,
+      "marks_per_question": 2.0
+    },
+    "long_answer": {
+      "expected": 2,
+      "generated": 2,
+      "marks_per_question": 5.0
+    }
+  },
+  "duplicate_count": 0,
+  "status": "draft",
+  "questions": [
+    {
+      "question_ref": "MCQ_1",
+      "question_text": "What is the correct order of the ten thousands place in the numbers given in Example 2?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 1: 5-digit numbers",
+      "topic_name": "digit numbers",
+      "learning_objective": "Understand digit numbers",
+      "source_chapter": "Chapter 1: 5-digit numbers",
+      "source_topic": "digit numbers",
+      "source_document": "class 5.pdf",
+      "source_page_number": 23,
+      "source_passage": "Example 2 Arranging 5-digit numbers in descending order Write 57,093, 52,169, 54,917, 57,298, 58,791 in descending order. w First, compare the digits in ten thousands place. If the digits in ten thousands place are same, then compare the digits in thousands place. w Arrange the given numbers in descending order. 58,791; 57,298; 57,093; 54,917; 52,169 are in descending order. Exercise 1.1 I. Insert commas at appropriate places in the following numbers. Write in words. 1) 32894 2) 18415 3) 99999 4) 40003 II. Write the following numbers in figures using commas. 1) Forty five thousand six hundred eighteen. 2) Eighty two thousand three. 3) Thirteen thousand seven hundred nine. 4) Ninety four thousand three hundred fourteen. III.",
+      "explanation": "The ten thousands place in the numbers is 5 for 57,093, 52,169, 54,917, 57,298, and 58,791. These numbers are in descending order based on the ten thousands place.",
+      "options": [
+        {
+          "key": "A",
+          "text": "57,093, 52,169, 54,917, 57,298, 58,791"
+        },
+        {
+          "key": "B",
+          "text": "58,791, 57,298, 57,093, 54,917, 52,169"
+        },
+        {
+          "key": "C",
+          "text": "52,169, 54,917, 57,093, 57,298, 58,791"
+        },
+        {
+          "key": "D",
+          "text": "58,791, 57,298, 52,169, 57,093, 54,917"
+        }
+      ],
+      "correct_answer": "B",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.0,
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "B",
+          "answer_key": "B",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 3,
+        "seconds": 187.1,
+        "passage_reselected": true
+      }
+    },
+    {
+      "question_ref": "MCQ_2",
+      "question_text": "Which number is the largest in the sequence 88,888, 78,888, 68,888,,.?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 2: Addition",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Addition",
+      "source_chapter": "Chapter 2: Addition",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 25,
+      "source_passage": "3) 88,888, 78,888, 68,888, , . 4) 30,453, 36,453, 39,453, . 5) 58,600, 62,600, 66,600, , . VIII. Write the following numbers in increasing order (Ascending order) 1) 30,435, 70,533, 20,411, 40,623. 2) 44,444, 44,044, 40,444, 40,044. 3) 63,841, 63,481, 63,148, 63,184. 4) 50,060, 50,500, 55,000, 50,006. 5) 20,325, 20,825, 20,302, 20,413. IX. Write the following numbers in decreasing order (Descending order) 1) 23,456 , 34,567, 12,345, 45,678. 2) 40,564 , 45,064, 45,604, 40,456. 3) 12,344, 12,340, 12,304, 13,244. 4) 77,770, 77,077, 77,777, 70,777. 5) 61,234, 62,134, 21,364, 12,364. X. Compare the following given numbers. Write =, > or < sign in the blanks. 1) 52,085. 2) 46,431 43,613. 3) 15,662 24,672. 4) 74,312 76,312. 5) 81,884 81,365.",
+      "explanation": "The sequence is decreasing by 10,000 each time, so the missing number should be 58,888.",
+      "options": [
+        {
+          "key": "A",
+          "text": "48,888"
+        },
+        {
+          "key": "B",
+          "text": "38,888"
+        },
+        {
+          "key": "C",
+          "text": "28,888"
+        },
+        {
+          "key": "D",
+          "text": "58,888"
+        }
+      ],
+      "correct_answer": "D",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.0,
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "D",
+          "answer_key": "D",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 82.3,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "MCQ_3",
+      "question_text": "What is the correct order for subtracting digits in a 5-digit number subtraction problem?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 3: Subtraction",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Subtraction",
+      "source_chapter": "Chapter 3: Subtraction",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 36,
+      "source_passage": "2) The total number of students of standard five in all the schools of a taluk is 5,728. If the number of girls is 3,572, find the number of boys in the schools. 3) Sanjeev has ` 8,524. He donated ` 2,937 to an orphanage charitable trust. How much amount is left with him ? Subtraction of 5-digit numbers without borrowing. Subtraction of 5-digit numbers is the same as that of subtraction of 4-digit numbers. Recall that the digits are subtracted in this order – units, tens, hundreds, thousands and ten thousands. Example 1 Find the difference between 75,389 and 32,174 Let us represent subtraction of these two numbers through pictures as shown below. Ten Thousands Hundreds Tens Units Thousands =",
+      "explanation": "The correct order is Units, Tens, Hundreds, Thousands, Ten Thousands, as stated in the textbook.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Units, Tens, Hundreds, Thousands, Ten Thousands"
+        },
+        {
+          "key": "B",
+          "text": "Ten Thousands, Thousands, Hundreds, Tens, Units"
+        },
+        {
+          "key": "C",
+          "text": "Thousands, Hundreds, Tens, Units, Ten Thousands"
+        },
+        {
+          "key": "D",
+          "text": "Units, Hundreds, Tens, Thousands, Ten Thousands"
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 1.0,
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "A",
+          "answer_key": "A",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 57.2,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "MCQ_4",
+      "question_text": "What is the total number of mobiles left unsold in the factory after November and December production and sales?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 4: Factors and multiples",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Factors and multiples",
+      "source_chapter": "Chapter 4: Factors and multiples",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 47,
+      "source_passage": "Exercise 3.2 I. Solve. 1) 54,398 + 24,897 - 39,486 2) 43,618 + 6,382 - 29,467 3) 21,679 + 27,428 - 2,438 II. Solve the following problems. 1) A mobile phone factory manufactures 23,715 mobiles in November and 34,160 mobiles in December. Out of them 42,534 mobiles were sold. Find how many mobiles are left unsold in the factory. 2) Mr. Anand has ` 15,282 in his bank account. He deposits ` 25,718 on Wednesday. He withdraws ` 30,145 on Thursday. Find his bank balance after withdrawal. 3) Mrs. Anita has ` 50,000 with her. She purchases a colour T.V. for `13,538 and a refrigerator for ` 16,990.",
+      "explanation": "The total production is 23,715 + 34,160 = 57,875. The total sales are 42,534. The unsold mobiles are 57,875 - 42,534 = 15,341.",
+      "options": [
+        {
+          "key": "A",
+          "text": "58,311"
+        },
+        {
+          "key": "B",
+          "text": "21,441"
+        },
+        {
+          "key": "C",
+          "text": "12,441"
+        },
+        {
+          "key": "D",
+          "text": "37,831"
+        }
+      ],
+      "correct_answer": "C",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.0,
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "C",
+          "answer_key": "C",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 78.7,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "MCQ_5",
+      "question_text": "What is the correct way to simplify a fraction to its lowest form?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 5: Fractions",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Fractions",
+      "source_chapter": "Chapter 5: Fractions",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 77,
+      "source_passage": "From the above examples, we can conclude that, equivalent fractions are obtained by dividing the numerator and the denominator of the given fraction by the same number (except 0). Thus, Example 2 : To get a simplified form of a fraction with lower terms, divide the numerator and the denominator of the given fraction by the same number. In this case the value of the equivalent fractions remain the same as the given fraction. Example 3 Reduce the fraction to its lowest form. (both the numerator and denominator are divided by same number 2.)",
+      "explanation": "To simplify a fraction to its lowest form, you divide the numerator and the denominator by the same number (except 0).",
+      "options": [
+        {
+          "key": "A",
+          "text": "Multiply the numerator and denominator by the same number"
+        },
+        {
+          "key": "B",
+          "text": "Divide the numerator and denominator by the same number"
+        },
+        {
+          "key": "C",
+          "text": "Add the numerator and denominator together"
+        },
+        {
+          "key": "D",
+          "text": "Subtract the denominator from the numerator"
+        }
+      ],
+      "correct_answer": "B",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 1.0,
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "B",
+          "answer_key": "B",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 3,
+        "seconds": 124.6,
+        "passage_reselected": true
+      }
+    },
+    {
+      "question_ref": "SA_1",
+      "question_text": "Describe how you can use your hands to identify and draw different types of angles. What are the right angle, acute angle, and obtuse angle in your hand positions?",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "unit_name": "Chapter 6: Angles",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Angles",
+      "source_chapter": "Chapter 6: Angles",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 79,
+      "source_passage": "Chapter - 6 ANGLES After studying this Chapter you can, n explain the meaning of an angle with the help of folded paper, sticks, hands of a clock etc., n identify the situations and objects where angles are formed in the surrounding environment, n measure and name the different angles, n identify right angle, acute angle and obtuse angle in the environment, n identify and use skillfully the instruments from a geometrical instrument box, n trace and draw right angle, acute angle and obtuse angle. Let us observe some of the daily activities. n When you stand in a line for marchfast, you will turn to your right or to your left, according to the instructions.",
+      "explanation": "The answer relies on the concept of angles formed by hand positions, which is directly stated in the textbook.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "I can identify a right angle by placing my hands together such that the fingers form a square shape. This indicates a 90-degree angle. An acute angle can be formed by placing my hands so that the fingers form a V-shape with the angle being less than 90 degrees. An obtuse angle is formed by placing my hands in an inverted V-shape, where the angle is more than 90 degrees but less than 180 degrees.",
+      "marking_points": [
+        "Identification of right, acute, and obtuse angles using hand positions.",
+        "Understanding of angle measurement in hands as indicators of angles in degrees.",
+        "Application of angle terminology in a practical, hands-on context."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.4,
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 2,
+        "seconds": 88.3,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "SA_2",
+      "question_text": "Why is it important to use a protractor to measure angles rather than a scale or compasses? Explain the specific use of a protractor in comparison to these other instruments.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "unit_name": "Chapter 7: Circles",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Circles",
+      "source_chapter": "Chapter 7: Circles",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 97,
+      "source_passage": "The name of the instrument and its use is given in the table below. Name of the Instrument Uses of the instrument a) To draw straight line and line segment. Scale (ruler) b) To measure the length of the line segment. To measure the length of the line segment accurately. Dividers Compasses To construct the circle of given radius. Protractor To measure the angle. a) To draw and measure the right angle. b) To draw parallel lines Set squares and perpendicular lines.",
+      "explanation": "The textbook explains the specific use of each instrument for different tasks, highlighting the importance of choosing the right tool for the job.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "A protractor is specifically used to measure angles, which is not the primary use of a scale (ruler) or compasses. A protractor has a graduated arc or a circular shape with degree markings, allowing for accurate angle measurement. A scale (ruler) is used for measuring the length of line segments, while compasses are used to construct circles of a given radius. Therefore, a protractor is the instrument of choice for measuring angles.",
+      "marking_points": [
+        "Protractors are used for measuring angles accurately.",
+        "Scales are used for measuring line segments.",
+        "Compasses are used for drawing circles.",
+        "explanation"
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.583,
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 46.5,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "SA_3",
+      "question_text": "Compare the use of standard units (metre, decametre, hectometre, kilometre) with non-standard units in measuring distances. Which method provides more accurate results and why?",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "unit_name": "Chapter 8: Length",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Length",
+      "source_chapter": "Chapter 8: Length",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 105,
+      "source_passage": "In your previous class you have learnt how to measure the length of various objects using hand span, cubit, fathom, foot span etc, They are not standard measurements. The measures vary when we use non-standard units. Hence, to know the exact length of objects we need a standard unit. The standard unit of measuring length of objects is 'Metre'. 'Metre' is denoted by 'm'. To measure long distances the standard units used are decametre, hectometre and kilometre. To measure short lengths, the standard units used are decimetre, centimetre and millimetre.",
+      "explanation": "The concept of standard units is crucial for accurate measurements.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Standard units like metre, decametre, hectometre, and kilometre provide more accurate results because they are uniform and universally accepted, whereas non-standard units vary in length and cannot be trusted for precise measurements. Standard units ensure consistency and reliability in distance measurements.",
+      "marking_points": [
+        "Standard units are uniform and universally accepted.",
+        "Non-standard units vary in length and cannot be trusted for precise measurements.",
+        "Standard units ensure consistency and reliability in distance measurements."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.5,
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 41.6,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "LA_1",
+      "question_text": "Compare the perimeter and area of a rectangle and a square. Explain the difference between the perimeter and area of a rectangle and a square. Use the formulas provided to calculate the perimeter and area of a rectangle with length 10 cm and breadth 5 cm, and a square with side length 6 cm. Compare the results and discuss the significance of the difference in the values obtained. Include the formulas used in your explanation.",
+      "question_type": "long_answer",
+      "difficulty": "medium",
+      "marks": 5.0,
+      "unit_name": "Chapter 9: Perimeter and Area",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Perimeter and Area",
+      "source_chapter": "Chapter 9: Perimeter and Area",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 114,
+      "source_passage": "Chapter - 9 PERIMETER AND AREA After studying this Chapter you can, Perimeter of rectangle and square n explain the meaning of perimeter, n find the perimeter of a rectangle by measuring its length and breadth, n explain that the sum of twice the length and twice the breadth of a rectangle is the perimeter of the rectangle, n calculate the perimeter of a rectangle by using the formula, n find the perimeter of a square by measuring its length, n calculate the perimeter of a square by using the formula, Area of rectangle and square : n explain the meaning of 'Area', n find the area of a rectangle by dividing it into unit squares, n explain that the area of a rectangle is the product of its length and breadth, n calculate the area of a",
+      "explanation": "The textbook provides the formulas for calculating the perimeter and area of a rectangle and a square, allowing for the comparison and calculation of the given shapes.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "The perimeter of a rectangle is calculated by adding together twice the length and twice the breadth. For a rectangle with length 10 cm and breadth 5 cm, the perimeter is 2 × (10 + 5) = 30 cm. The area of a rectangle is the product of its length and breadth. For the same rectangle, the area is 10 × 5 = 50 square cm. For a square with side length 6 cm, the perimeter is 4 × 6 = 24 cm, and the area is 6 × 6 = 36 square cm. The perimeter of the square is smaller than the perimeter of the rectangle, but the area of the square is larger. This is because the square has all sides equal, so its perimeter is less, while its area is more due to the multiplication of its side length. The difference in values is significant as it shows the different ways perimeter and area measure the dimensions of shapes.",
+      "marking_points": [
+        "Understanding of the formulas for perimeter and area of a rectangle and a square.",
+        "Calculation of perimeter and area using the given formulas.",
+        "Comparison of the results to highlight the difference between perimeter and area.",
+        "Explanation of why the square has a smaller perimeter but a larger area.",
+        "Discussion of the significance of the difference in the values obtained."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.4,
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 80.3,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "LA_2",
+      "question_text": "Based on the bar graph provided, analyze the sales data of a baker’s shop. Explain the sales pattern by comparing items and identifying the highest and lowest selling items. Additionally, calculate the total sales of chocolates and biscuits combined. Use the information given in the bar graph to support your explanation. Include the following in your answer: the total sales of chocolates and biscuits, the maximum and minimum selling items, and a",
+      "question_type": "long_answer",
+      "difficulty": "medium",
+      "marks": 5.0,
+      "unit_name": "Chapter 10: Data Handling",
+      "topic_name": "Unidentified Topic",
+      "learning_objective": "Understand concepts in Data Handling",
+      "source_chapter": "Chapter 10: Data Handling",
+      "source_topic": "Unidentified Topic",
+      "source_document": "class 5.pdf",
+      "source_page_number": 148,
+      "source_passage": "The data is represented in columns by drawing horizontal rectangles, with uniform space between them. The representation of data in columns by drawing vertical or horizontal rectangles with uniform space between them is called a “Bar Graph’. Interpretation of Bar Graph The following bar graph shows the sales in a baker’s shop in a day. Rupees Chocolates Biscuits Cakes Buns Bread Items What is the information given by the bar graph ? What is the sale of buns and cakes ? Which item has the maximum sale ? Which item has the minimum sale ? Bar graph represents the relation between sales in a baker's items and the rupees. Sale of Bun is the more sales compared to cakes. Chocolates item nos the maximum sale. Biscuits item has the minimum sale.",
+      "explanation": "The student must understand how to read and interpret a bar graph to answer the question correctly.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "The bar graph shows that chocolates have the highest sales, followed by cakes, buns, biscuits, and bread. The sales of buns are the highest, and biscuits have the lowest sales. The total sales of chocolates and biscuits combined is 500 + 200 = 700 rupees. Chocolates have the maximum sales, and biscuits have the minimum sales. The total sales of chocolates and biscuits combined is 700 rupees. The concept used here is the interpretation of bar graphs to compare sales of different items in a baker's shop, and the calculation of total sales for two items using the data provided in the bar graph.",
+      "marking_points": [
+        "Identifying the maximum and minimum selling items.",
+        "Calculating the total sales of chocolates and biscuits.",
+        "Comparing the sales of different items.",
+        "Interpreting the bar graph to understand the sales pattern.",
+        "Calculating the total sales of two items from the bar graph."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.667,
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 68.6,
+        "passage_reselected": false
+      }
+    }
+  ]
+}

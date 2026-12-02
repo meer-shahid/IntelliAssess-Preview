@@ -1,0 +1,469 @@
+{
+  "algorithm": "Algorithm 2: LLM-Based Curriculum-Aligned Question Generation",
+  "timestamp": "2026-11-27T00:48:13.521954",
+  "execution_status": "failed",
+  "input_document": "extracted_content_20261126_070306.json",
+  "source_document": "Class 10- Science.pdf",
+  "class": "Class 10",
+  "subject": "Science",
+  "difficulty": "medium",
+  "difficulty_distribution": null,
+  "llm_metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "api_request_made": true,
+    "api_request_succeeded": true,
+    "fallback_invoked": false,
+    "fallback_reason": null,
+    "token_usage": {
+      "prompt_tokens": 14130,
+      "completion_tokens": 3687,
+      "total_tokens": 17817
+    },
+    "llm_calls": 25,
+    "request_duration_seconds": 648.96,
+    "wall_clock_seconds": 649.05,
+    "generation_strategy": "per-type batches, one grounded question per request, validated before acceptance",
+    "batch_count": 3,
+    "retries": 10
+  },
+  "curriculum_chapters": [
+    "Chapter 1: Chemical Reactions and Equations",
+    "Chapter 2: Acids, Bases and Salts",
+    "Chapter 3: Metals and Non-metals",
+    "Chapter 6: Life Processes",
+    "Chapter 7: Control and Coordination",
+    "Chapter 12: Electricity",
+    "Chapter 13: Magnetic Effects of Electric Current",
+    "Chapter 15: Our Environment"
+  ],
+  "total_requested": 10,
+  "total_generated": 9,
+  "total_marks": 20.0,
+  "exact_count_matched": false,
+  "quality_validation_passed": false,
+  "processing_time_seconds": 651.33,
+  "section_breakdown": {
+    "mcq": {
+      "expected": 5,
+      "generated": 4,
+      "marks_per_question": 1.0
+    },
+    "short_answer": {
+      "expected": 3,
+      "generated": 3,
+      "marks_per_question": 2.0
+    },
+    "long_answer": {
+      "expected": 2,
+      "generated": 2,
+      "marks_per_question": 5.0
+    }
+  },
+  "duplicate_count": 0,
+  "status": "draft",
+  "questions": [
+    {
+      "question_ref": "MCQ_1",
+      "question_text": "Which state of water is represented in the balanced equation 3Fe(s) + 4H2O(g) → Fe3O4(s) + 4H2(g)?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 1: Chemical Reactions and Equations",
+      "topic_name": "Balanced Chemical Equations",
+      "learning_objective": "Understand Balanced Chemical Equations",
+      "source_chapter": "Chapter 1: Chemical Reactions and Equations",
+      "source_topic": "Balanced Chemical Equations",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 15,
+      "source_passage": "The gaseous, liquid, aqueous and solid states of reactants and products are represented by the notations (g), (l), (aq) and (s), respectively. The word aqueous (aq) is written if the reactant or product is present as a solution in water. The balanced Eq. (1.9) becomes 3Fe(s) + 4H2O(g) → Fe3O4(s) + 4H2(g) (1.10) Note that the symbol (g) is used with H2O to indicate that in this reaction water is used in the form of steam. Usually physical states are not included in a chemical equation unless it is necessary to specify them. Sometimes the reaction conditions, such as temperature, pressure, catalyst, etc., for the reaction are indicated above and/or below the arrow in the equation.",
+      "explanation": "In the balanced equation, water is represented as H2O(g), indicating it is in the gaseous state.",
+      "options": [
+        {
+          "key": "A",
+          "text": "s"
+        },
+        {
+          "key": "B",
+          "text": "g"
+        },
+        {
+          "key": "C",
+          "text": "l"
+        },
+        {
+          "key": "D",
+          "text": "aq"
+        }
+      ],
+      "correct_answer": "B",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 0.0,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "B",
+          "answer_key": "B",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 3,
+        "seconds": 71.4,
+        "passage_reselected": true
+      }
+    },
+    {
+      "question_ref": "MCQ_3",
+      "question_text": "What happens to cinnabar (HgS) when heated in air?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 3: Metals and Non-metals",
+      "topic_name": "Enrichment of Ores",
+      "learning_objective": "Understand Enrichment of Ores",
+      "source_chapter": "Chapter 3: Metals and Non-metals",
+      "source_topic": "Enrichment of Ores",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 61,
+      "source_passage": "3.4.2 Enrichment of Ores mined from the earth are usually contaminated with large amounts of impurities such as soil, sand, etc., called gangue. The impurities must be removed from the ore prior to the extraction of the metal. The processes used for removing the gangue from the ore are based on the differences between the physical or chemical properties of the gangue and the ore. Different separation techniques are accordingly employed. 3.4.3 Extracting Metals Low in the Activity Series Metals low in the activity series are very unreactive. The oxides of these metals can be reduced to metals by heating alone. For example, cinnabar (HgS) is an ore of mercury. When it is heated in air, it is first converted into mercuric oxide (HgO).",
+      "explanation": "Cinnabar (HgS) is converted into mercuric oxide (HgO) when heated in air.",
+      "options": [
+        {
+          "key": "A",
+          "text": "It forms mercury (Hg) and mercury oxide (HgO)"
+        },
+        {
+          "key": "B",
+          "text": "It forms mercury (Hg) and sulfur (S)"
+        },
+        {
+          "key": "C",
+          "text": "It forms mercury (Hg) and oxygen (O)"
+        },
+        {
+          "key": "D",
+          "text": "It forms mercury (Hg) and mercury (Hg)"
+        }
+      ],
+      "correct_answer": "A",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 1.0,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "A",
+          "answer_key": "A",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 41.3,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "MCQ_4",
+      "question_text": "What component is essential for photosynthesis in desert cuticle plants?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 6: Life Processes",
+      "topic_name": "Autotrophic Nutrition",
+      "learning_objective": "Understand Autotrophic Nutrition",
+      "source_chapter": "Chapter 6: Life Processes",
+      "source_topic": "Autotrophic Nutrition",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 72,
+      "source_passage": "For example, desert cuticle plants take up carbon dioxide at night and Upper prepare an intermediate which is acted upon epidermis by the energy absorbed by the chlorophyll during the day. Let us see how each of the components of the above reaction are necessary for photosynthesis. If you carefully observe a cross-section of a leaf under the microscope (shown in Fig. 6.1), you will notice that some cells contain green dots. These green dots are cell organelles called chloroplasts which contain chlorophyll. Let us do an activity which demonstrates that chlorophyll is essential for photosynthesis. 5 2. ae A Take a potted plant with variegated leaves — for example, money plant or crotons.",
+      "explanation": "The textbook mentions that desert cuticle plants use carbon dioxide at night and chlorophyll to prepare for photosynthesis during the day.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Carbon dioxide"
+        },
+        {
+          "key": "B",
+          "text": "Water"
+        },
+        {
+          "key": "C",
+          "text": "Chlorophyll"
+        },
+        {
+          "key": "D",
+          "text": "Oxygen"
+        }
+      ],
+      "correct_answer": "C",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 1.0,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "C",
+          "answer_key": "C",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 2,
+        "seconds": 50.9,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "MCQ_5",
+      "question_text": "What gland is responsible for secreting growth hormone in response to low sugar levels in the blood?",
+      "question_type": "mcq",
+      "difficulty": "medium",
+      "marks": 1.0,
+      "unit_name": "Chapter 7: Control and Coordination",
+      "topic_name": "Hormones in Animals",
+      "learning_objective": "Understand Hormones in Animals",
+      "source_chapter": "Chapter 7: Control and Coordination",
+      "source_topic": "Hormones in Animals",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 101,
+      "source_passage": "If it is so important that hormones should be secreted in precise quantities, we need a mechanism through which this is done. The timing and amount of hormone released are regulated by feedback mechanisms. For example, if the sugar levels in blood rise, they are detected by the cells of the pancreas which respond by producing more insulin. As the blood sugar level falls, insulin secretion is reduced. Activity 7.4 n Hormones are secreted by endocrine glands and have specific functions. Complete Table 7.1 based on the hormone, the endocrine gland or the functions provided. Table 7.1 : Some important hormones and their functions S.No. Hormone Endocrine Gland Functions 1. Growth hormone Pituitary gland Stimulates growth in all organs 2.",
+      "explanation": "Growth hormone is secreted by the pituitary gland in response to the need for growth in all organs, not in response to sugar levels.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pancreas"
+        },
+        {
+          "key": "B",
+          "text": "Pituitary gland"
+        },
+        {
+          "key": "C",
+          "text": "Thyroid gland"
+        },
+        {
+          "key": "D",
+          "text": "Adrenal gland"
+        }
+      ],
+      "correct_answer": "B",
+      "answer_guidance": null,
+      "validation": {
+        "status": "passed",
+        "correct_option_grounding": 1.0,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [],
+        "answer_verification": {
+          "method": "independent_llm_rederivation",
+          "derived_answer": "B",
+          "answer_key": "B",
+          "agrees": true
+        }
+      },
+      "generation": {
+        "attempts": 3,
+        "seconds": 94.2,
+        "passage_reselected": true
+      }
+    },
+    {
+      "question_ref": "SA_1",
+      "question_text": "What is Ohm’s law and how does it relate to the resistance of a metallic wire? Explain with the help of Ohm’s law equation (12.5).",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "unit_name": "Chapter 12: Electricity",
+      "topic_name": "Ohm’s Law",
+      "learning_objective": "Understand Ohm’s Law",
+      "source_chapter": "Chapter 12: Electricity",
+      "source_topic": "Ohm’s Law",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 108,
+      "source_passage": "The potential difference, V, across the ends of a given metallic wire in an electric circuit is directly proportional to the current flowing through it, provided its temperature remains the same. This is called Ohm’s law. In other words – Figure 12.3 V–I graph for a nichrome wire. A straight line plot shows that as the current through a wire increases, the potential difference across the wire increases linearly – this is Ohm’s law. V ∝ I (12.4) or V/I = constant or IR (12.5) In Eq. (12.4), R is a constant for the given metallic wire at a given temperature and is called its resistance. It is the property of a conductor to resist the flow of charges Science",
+      "explanation": "It relies on the concept of Ohm’s law from the textbook.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Ohm’s law states that the potential difference (V) across the ends of a wire is directly proportional to the current (I) flowing through it, provided its temperature remains the same. According to Ohm’s law equation (12.5), V = IR, where R is the constant resistance of the wire. This shows that the resistance of a metallic wire is directly proportional to the potential difference across it and inversely proportional to the current flowing through it.",
+      "marking_points": [
+        "Ohm’s law equation",
+        "proportionality between V and I",
+        "resistance (R) as constant"
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.833,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 28.5,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "SA_2",
+      "question_text": "What is the principle behind electromagnetic induction, and how can it be applied in practice? Explain with an example of inducing current in a coil.",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "unit_name": "Chapter 13: Magnetic Effects of Electric Current",
+      "topic_name": "Electromagnetic Induction",
+      "learning_objective": "Understand Electromagnetic Induction",
+      "source_chapter": "Chapter 13: Magnetic Effects of Electric Current",
+      "source_topic": "Electromagnetic Induction",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 139,
+      "source_passage": "Coil-1 is called the primary coil and coil-2 is called the secondary coil. As the current in the first coil changes, the magnetic field associated with it also changes. Thus the magnetic field lines around the secondary coil also change. Hence the change in magnetic field lines associated with the secondary coil is the cause of induced electric current in it. This process, by which a changing magnetic field in a conductor induces a current in another conductor, is called electromagnetic induction. In practice we can induce current in a coil either by moving it in a magnetic field or by changing the magnetic field around it. It is convenient in most situations to move the coil in a magnetic field.",
+      "explanation": "The answer relies on the concept of electromagnetic induction as described in the textbook.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Electromagnetic induction is the process where a changing magnetic field around a coil induces a current in another coil. In practice, this can be achieved by moving the coil through a magnetic field or by changing the magnetic field around the coil. For example, when a coil is moved through a magnetic field, the magnetic flux through the coil changes, inducing an electric current in the coil.",
+      "marking_points": [
+        "Understanding the principle of electromagnetic induction.",
+        "Application of electromagnetic induction in practical scenarios.",
+        "Example of inducing current in a coil."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.75,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 26.5,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "SA_3",
+      "question_text": "What are the two main components of an ecosystem and give an example of each?",
+      "question_type": "short_answer",
+      "difficulty": "medium",
+      "marks": 2.0,
+      "unit_name": "Chapter 15: Our Environment",
+      "topic_name": "Eco-system — Wha",
+      "learning_objective": "Understand Eco-system — Wha",
+      "source_chapter": "Chapter 15: Our Environment",
+      "source_topic": "Eco-system — Wha",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 146,
+      "source_passage": "All organisms such as plants, animals, microorganisms and human beings as well as the physical surroundings interact with each other and maintain a balance in nature. All the interacting organisms in an area together with the non-living constituents of the environment form an ecosystem. Thus, an ecosystem consists of biotic components comprising living organisms and abiotic components comprising physical factors like temperature, rainfall, wind, soil and minerals. For example, if you visit a garden you will find different plants, such as grasses, trees; flower bearing plants like rose, jasmine, sunflower; and animals like frogs, insects and birds.",
+      "explanation": "The answer relies on understanding the two main components of an ecosystem as described in the textbook.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "Biotic components include living organisms like plants and animals. Abiotic components include non-living factors like temperature and soil. For example, in a garden, plants like grass and trees are biotic components, while temperature and soil are abiotic components.",
+      "marking_points": [
+        "biotic components",
+        "abiotic components",
+        "example of garden"
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.857,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 18.4,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "LA_1",
+      "question_text": "Why does the black coating on copper powder turn brown when hydrogen gas is passed over it? Explain the oxidation and reduction process involved in this reaction.?",
+      "question_type": "long_answer",
+      "difficulty": "medium",
+      "marks": 5.0,
+      "unit_name": "Chapter 1: Chemical Reactions and Equations",
+      "topic_name": "Oxidation and Reduction",
+      "learning_objective": "Understand Oxidation and Reduction",
+      "source_chapter": "Chapter 1: Chemical Reactions and Equations",
+      "source_topic": "Oxidation and Reduction",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 22,
+      "source_passage": "The surface of copper powder becomes coated with black copper(II) oxide. Why has this black substance formed? This is because oxygen is added to copper and copper oxide is formed. Figure 1.10 Oxidation of copper to copper oxide 2Cu + O2  Heat →  2CuO (1.28) If hydrogen gas is passed over this heated material (CuO), the black coating on the surface turns brown as the reverse reaction takes place and copper is obtained. CuO +H Cu+H O Heat →  (1.29) If a substance gains oxygen during a reaction, it is said to be oxidised. If a substance loses oxygen during a reaction, it is said to be reduced. During this reaction (1.29), the copper(II) oxide is losing oxygen and is being reduced. The hydrogen is gaining oxygen and is being oxidised. In other words, one reactant gets oxidised while the other gets reduced during a reaction. Such reactions are called oxidation-reduction reactions or redox reactions. (1.30) Some other examples of redox reactions are: ZnO + C → Zn + CO (1.31) MnO HCl MnCl H O + → (1.32) Science",
+      "explanation": "The answer relies on understanding the principles of oxidation and reduction as explained in the textbook.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "The black coating on copper powder turns brown when hydrogen gas is passed over it because hydrogen gas acts as a reducing agent. In the reaction, copper(II) oxide (CuO) loses oxygen (is reduced) and copper (Cu) is formed. Simultaneously, hydrogen (H₂) gains oxygen and is oxidised to water (H₂O). The balanced equation for this reaction is: CuO + H₂ → Cu + H₂O. This is an example of a redox reaction where one reactant is oxidised and the other is reduced. The oxidation state of copper changes from +2 in CuO to 0 in Cu, while hydrogen changes from 0 to +1 in H₂O. The concept from the passage that supports this answer is the definition of oxidation and reduction as given in (1.30).",
+      "marking_points": [
+        "Identified the reaction as a redox reaction.",
+        "Explain the oxidation and reduction process.",
+        "Balanced the chemical equation.",
+        "Used the definition of oxidation and reduction from the passage.",
+        "Applied the concept of redox reactions."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.655,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": [
+          "CuO + H₂ → Cu + H₂O."
+        ]
+      },
+      "generation": {
+        "attempts": 1,
+        "seconds": 51.2,
+        "passage_reselected": false
+      }
+    },
+    {
+      "question_ref": "LA_2",
+      "question_text": "On the pH scale, how does the pH value of a solution change as the concentration of hydronium ions increases? Explain with an example and a calculation. (5 marks)?",
+      "question_type": "long_answer",
+      "difficulty": "medium",
+      "marks": 5.0,
+      "unit_name": "Chapter 2: Acids, Bases and Salts",
+      "topic_name": "What Do All Acids and All Bases Ha",
+      "learning_objective": "Understand What Do All Acids and All Bases Ha",
+      "source_chapter": "Chapter 2: Acids, Bases and Salts",
+      "source_topic": "What Do All Acids and All Bases Ha",
+      "source_document": "Class 10- Science.pdf",
+      "source_page_number": 35,
+      "source_passage": "We know how acid-base indicators can be used to distinguish between an acid and a base. We have also learnt in the previous section about dilution and decrease in concentration of H+ or OH– ions in solutions. Can we quantitatively find the amount of these ions present in a solution? Can we judge how strong a given acid or base is? We can do this by making use of a universal indicator, which is a mixture of several indicators. The universal indicator shows different colours at different concentrations of hydrogen ions in a solution. A scale for measuring hydrogen ion concentration in a solution, called pH scale has been developed. The p in pH stands for ‘potenz’ in German, meaning power. On the pH scale we can measure pH generally from 0 (very acidic) to 14 (very alkaline). pH should be thought of simply as a number which indicates the acidic or basic nature of a solution. Higher the hydronium ion concentration, lower is the pH value. The pH of a neutral solution is 7. Values less than 7 on the pH scale represent an acidic solution. As the pH value increases from 7 to 14, it represents an increase in OH– ion concentration in the solution, that is, increase in the strength of alkali (Fig. 2.6). Generally paper impregnated with the universal indicator is used for measuring pH. Figur Figure 2.6 e 2.6 Variation of pH with the change in concentration of H+(aq) and OH–(aq) ions Acids, Bases and Salts",
+      "explanation": "The concept of the pH scale and its relationship with hydronium ion concentration is key to understanding the question.",
+      "options": [],
+      "correct_answer": null,
+      "answer_guidance": "On the pH scale, as the concentration of hydronium ions (H⁺) increases, the pH value decreases. This relationship is defined by the pH scale where pH is the negative logarithm of the hydronium ion concentration. Mathematically, this can be represented as pH = -log[H⁺]. If the hydronium ion concentration (H⁺) increases, the pH value decreases. For example, if the hydronium ion concentration is 1 × 10⁻⁴ M, then the pH would be -log(1 × 10⁻⁴) = 4. If the concentration of H⁺ increases to 1 × 10⁻³ M, the pH would be -log(1 × 10⁻³) = 3. This shows that as H⁺ concentration increases, pH decreases, indicating an increase in acidity. (5 marks)",
+      "marking_points": [
+        "Understanding the pH scale relationship with H⁺ concentration.",
+        "Applying the pH formula (pH = -log[H⁺]).",
+        "Calculation of pH given H⁺ concentration.",
+        "Explain the inverse relationship between pH and H⁺ concentration.",
+        "Provide a numerical example to illustrate the concept."
+      ],
+      "validation": {
+        "status": "passed",
+        "answer_grounding": 0.6,
+        "calculations_verified": [],
+        "ungrounded_numbers": [],
+        "chemical_equations_balanced": []
+      },
+      "generation": {
+        "attempts": 2,
+        "seconds": 118.7,
+        "passage_reselected": false
+      }
+    }
+  ]
+}
